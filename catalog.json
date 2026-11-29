@@ -1,0 +1,2148 @@
+{
+ "name": "Graph Software — downloads",
+ "repository": "https://github.com/Graph-Software/downloads",
+ "manager": "controlgraph",
+ "made_by": {
+  "name": "Gauna — Francesco Gauna Rizzo",
+  "role": "programmer and founder",
+  "url": "https://github.com/gaunamusic"
+ },
+ "sections": [
+  {
+   "id": "apps",
+   "name": "Apps",
+   "folder": "apps/"
+  },
+  {
+   "id": "plugins",
+   "name": "Plugins",
+   "folder": "plugins/"
+  },
+  {
+   "id": "modules",
+   "name": "Modules",
+   "folder": "modules/"
+  },
+  {
+   "id": "languages",
+   "name": "Languages",
+   "folder": "languages/"
+  },
+  {
+   "id": "libraries",
+   "name": "Libraries",
+   "folder": "libraries/"
+  }
+ ],
+ "products": [
+  {
+   "id": "akwf",
+   "name": "AKWF — Adventure Kid Waveforms",
+   "kind": "Wavetables",
+   "description": "4358 single-cycle waveforms",
+   "section": "libraries",
+   "leaf": "wavetables",
+   "group": null,
+   "family": null,
+   "also_in": [],
+   "author": "Kristoffer Ekstrand (Adventure Kid)",
+   "status": "test version",
+   "version": "contenuto-7f47903ff2ab",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "CC0-1.0",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "juce-gaunacompasso",
+   "name": "Amplus",
+   "kind": "Utility · Mixing · Stereo",
+   "description": "Utility and stereo imager: gain, polarity, M/S, width, bass mono",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.2-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Amplus-0.1.2-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Amplus-0.1.2-beta-macOS.pkg",
+     "bytes": 17182249,
+     "sha256": "bf75c435b32090465a241e1ed9986b37ef10ff5d67b16ef719fa855e9126d94d"
+    },
+    {
+     "system": "linux",
+     "file": "Amplus-0.1.2-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Amplus-0.1.2-beta-linux-x86_64.tar.gz",
+     "bytes": 7621598,
+     "sha256": "d17ce10edcc3cbec952bf2742c8381aa52e372a3e4b7a8731323a24c7e3fc1d7"
+    },
+    {
+     "system": "windows",
+     "file": "Amplus-0.1.2-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Amplus-0.1.2-beta-windows-x86_64.msi",
+     "bytes": 7949824,
+     "sha256": "7f51e1a5edf3a40f78802f8b499f9d1fc0a2678ad2ca68fe71f9a48a8adc04fb"
+    }
+   ]
+  },
+  {
+   "id": "audiograph",
+   "name": "AudioGraph",
+   "kind": "Audio workstation",
+   "description": "The audio edition of MediaGraph: record, edit and mix audio and MIDI tracks, render them, and read the notes in a score. VST3, AU, CLAP and LV2 plug-ins, each in its own process",
+   "section": "apps",
+   "leaf": "apps",
+   "group": null,
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "coming soon",
+   "version": null,
+   "systems": [],
+   "formats": [],
+   "licence": "",
+   "install_with": null,
+   "downloads": []
+  },
+  {
+   "id": "juce-gaunavolta",
+   "name": "Camera",
+   "kind": "Reverb",
+   "description": "Multi-mode reverb: plate, hall, room, velvet, classic, gated, shimmer",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.1-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Camera-0.1.1-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Camera-0.1.1-beta-macOS.pkg",
+     "bytes": 17574259,
+     "sha256": "90f575a4f02588464ce7f81acb33cadf7ee5fc35bd15b4479ef3436e36e09982"
+    },
+    {
+     "system": "linux",
+     "file": "Camera-0.1.1-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Camera-0.1.1-beta-linux-x86_64.tar.gz",
+     "bytes": 7781931,
+     "sha256": "0eaeeae11955f16f68efbb244954fe6b8800e4d96cb4a06150ac8061330beadf"
+    },
+    {
+     "system": "windows",
+     "file": "Camera-0.1.1-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Camera-0.1.1-beta-windows-x86_64.msi",
+     "bytes": 8115712,
+     "sha256": "b907d5d0f83beabdfd3acd941be44e11c56f74986d5a150b685fb7f786adfd9a"
+    }
+   ]
+  },
+  {
+   "id": "juce-gaunaspola",
+   "name": "Clinamen",
+   "kind": "Delay",
+   "description": "Sixteen delay slots on a grid, with cross-feedback returns",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.2-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Clinamen-0.1.2-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Clinamen-0.1.2-beta-macOS.pkg",
+     "bytes": 18097422,
+     "sha256": "f0a57609c4ebb5f4737730e434f21269142ee498e4592db6721d4c50de6f30c9"
+    },
+    {
+     "system": "linux",
+     "file": "Clinamen-0.1.2-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Clinamen-0.1.2-beta-linux-x86_64.tar.gz",
+     "bytes": 8031419,
+     "sha256": "8ae301201d57cec6299fbd2038fac4551864c814333132768c4b3ab733664219"
+    },
+    {
+     "system": "windows",
+     "file": "Clinamen-0.1.2-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Clinamen-0.1.2-beta-windows-x86_64.msi",
+     "bytes": 8448000,
+     "sha256": "d4df451509fb5cd1ee9161ac9221ef77a991dadd7b2b560cf53af6154702f6dc"
+    }
+   ]
+  },
+  {
+   "id": "controlgraph",
+   "name": "ControlGraph",
+   "kind": "Download manager",
+   "description": "Installs, updates and checks the Gauna suite, verifying every signature",
+   "section": "apps",
+   "leaf": "apps",
+   "group": null,
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "0.1.7",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [],
+   "licence": "MIT",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "ControlGraph-0.1.7-arm64.dmg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.7-arm64.dmg",
+     "for": "macOS 11 or later, Apple silicon",
+     "for_it": "macOS 11 o più nuovo, Apple silicon"
+    },
+    {
+     "system": "macos",
+     "file": "ControlGraph-0.1.7-universal.dmg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.7-universal.dmg",
+     "for": "macOS 11 or later, Apple silicon or Intel",
+     "for_it": "macOS 11 o più nuovo, Apple silicon o Intel"
+    },
+    {
+     "system": "macos",
+     "file": "ControlGraph-0.1.7-legacy.dmg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.7-legacy.dmg",
+     "for": "macOS 10.13 or later, Intel",
+     "for_it": "macOS 10.13 o più nuovo, Intel"
+    },
+    {
+     "system": "linux",
+     "file": "ControlGraph-x86_64.AppImage",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-x86_64.AppImage",
+     "for": "Linux, x86_64 (glibc 2.35 or later, as in Ubuntu 22.04)",
+     "for_it": "Linux, x86_64 (glibc 2.35 o più nuova, come Ubuntu 22.04)"
+    },
+    {
+     "system": "linux",
+     "file": "ControlGraph-arm64.AppImage",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-arm64.AppImage",
+     "for": "Linux, arm64 (glibc 2.35 or later, as in Ubuntu 22.04)",
+     "for_it": "Linux, arm64 (glibc 2.35 o più nuova, come Ubuntu 22.04)"
+    },
+    {
+     "system": "windows",
+     "file": "ControlGraph-0.1.7-x64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.7-x64.msi",
+     "for": "Windows 10 or 11, x64",
+     "for_it": "Windows 10 o 11, x64"
+    },
+    {
+     "system": "windows",
+     "file": "ControlGraph-0.1.7-arm64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.7-arm64.msi",
+     "for": "Windows 11, ARM64",
+     "for_it": "Windows 11, ARM64"
+    }
+   ],
+   "source_code": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-source.zip"
+  },
+  {
+   "id": "csgraph",
+   "name": "CSGraph",
+   "kind": "Sound programming environment",
+   "description": "Our environment for Csound: editor, modules with their controls, presets, MIDI learn, probes. Csound inside, unchanged",
+   "section": "languages",
+   "leaf": "languages",
+   "group": null,
+   "family": null,
+   "also_in": [
+    "apps"
+   ],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "0.1.0",
+   "systems": [
+    "macos"
+   ],
+   "formats": [],
+   "licence": "GPL-3.0",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "CSGraph-0.1.0-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/CSGraph-0.1.0-macOS.pkg",
+     "bytes": 236961218,
+     "sha256": "1c920a6681f7f2a3852ee3f0bb9783aa3aa4a01917eeecb39b5334b75cac09ef"
+    }
+   ],
+   "original": {
+    "name": "Csound",
+    "author": "The Csound Developers",
+    "url": "https://github.com/csound/csound/releases/tag/7.0.0"
+   },
+   "source_code": "https://github.com/Graph-Software/downloads/releases/download/languages/CSGraph-0.1.0-source.tar.gz"
+  },
+  {
+   "id": "csound",
+   "name": "Csound",
+   "kind": "Sound programming language",
+   "description": "Csound, built by us: no admin password, all in one folder",
+   "section": "languages",
+   "leaf": "languages",
+   "group": null,
+   "family": null,
+   "also_in": [],
+   "author": "The Csound Developers",
+   "status": "test version",
+   "version": "7.0.0",
+   "systems": [
+    "macos"
+   ],
+   "formats": [],
+   "licence": "",
+   "install_with": "ControlGraph",
+   "downloads": [],
+   "shown_under": "csgraph"
+  },
+  {
+   "id": "juce-gaunavaglio",
+   "name": "Discrimen",
+   "kind": "Filter",
+   "description": "Up to 32 filters on a grid, with up to 32 tempo-synced modulators",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.2-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Discrimen-0.1.2-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Discrimen-0.1.2-beta-macOS.pkg",
+     "bytes": 18185665,
+     "sha256": "c8200631aa4d0cb69593fdb1191ab635cada33e1b2989b7675eb4283e531aac7"
+    },
+    {
+     "system": "linux",
+     "file": "Discrimen-0.1.2-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Discrimen-0.1.2-beta-linux-x86_64.tar.gz",
+     "bytes": 8043829,
+     "sha256": "f47729fbbdd1b4c2e428418f3f715d9d8c22ddb2dd098d0c5a081a4ede07a01c"
+    },
+    {
+     "system": "windows",
+     "file": "Discrimen-0.1.2-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Discrimen-0.1.2-beta-windows-x86_64.msi",
+     "bytes": 8475648,
+     "sha256": "344d36fc642344beda715981b4039d5b4a1990f2e2ec4e7a2755c126c3ee6ddd"
+    }
+   ]
+  },
+  {
+   "id": "vcv-dualstageadsr",
+   "name": "Dual Stage ADSR",
+   "kind": "Envelope generator · Polyphonic",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "modulators",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "juce-gaunacalco",
+   "name": "Exemplar",
+   "kind": "Audio effect",
+   "description": "Captures a fragment from the input and replays it in four ways, with tempo-synced stutter and time-stretch",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.5-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Exemplar-0.1.5-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Exemplar-0.1.5-beta-macOS.pkg",
+     "bytes": 17678277,
+     "sha256": "816bcd601ce030362b537025e3c1f72e3e68eed06388f329dc63ab44a4e620f8"
+    },
+    {
+     "system": "linux",
+     "file": "Exemplar-0.1.5-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Exemplar-0.1.5-beta-linux-x86_64.tar.gz",
+     "bytes": 7830792,
+     "sha256": "dd18e64bbf9a39f2bc2af26d07194d596d7fa011c626e5299d79fbcb3678e7e0"
+    },
+    {
+     "system": "windows",
+     "file": "Exemplar-0.1.5-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Exemplar-0.1.5-beta-windows-x86_64.msi",
+     "bytes": 8147968,
+     "sha256": "cfd14e5b5324c5634675c133414740e583785dd8e05451ddf993d8cb77f8c6d5"
+    }
+   ]
+  },
+  {
+   "id": "faustgraph",
+   "name": "FaustGraph",
+   "kind": "Faust programming environment",
+   "description": "Our environment for Faust: editor, controls, diagram, scope, and export to VST3, AU, CLAP, LV2 and VCV Rack plugins. Faust inside, unchanged",
+   "section": "languages",
+   "leaf": "languages",
+   "group": null,
+   "family": null,
+   "also_in": [
+    "apps"
+   ],
+   "author": "Francesco Gauna Rizzo",
+   "status": "coming soon",
+   "version": null,
+   "systems": [],
+   "formats": [],
+   "licence": "GPL-3.0",
+   "install_with": null,
+   "downloads": []
+  },
+  {
+   "id": "juce-gaunafucina",
+   "name": "Fornax",
+   "kind": "Distortion",
+   "description": "Saturation and wavefolder, with antiderivative antialiasing and oversampling",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.3-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Fornax-0.1.3-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Fornax-0.1.3-beta-macOS.pkg",
+     "bytes": 17931640,
+     "sha256": "5a7e92d4a314a2db7663f3881c4c338e0a452af758b0409b69ce9f1bbb5b1adf"
+    },
+    {
+     "system": "linux",
+     "file": "Fornax-0.1.3-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Fornax-0.1.3-beta-linux-x86_64.tar.gz",
+     "bytes": 7918959,
+     "sha256": "0c1e7c06b704d4d1d46bab91ddcc29bf22848cc521b6bd7767c8e66222853331"
+    },
+    {
+     "system": "windows",
+     "file": "Fornax-0.1.3-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Fornax-0.1.3-beta-windows-x86_64.msi",
+     "bytes": 8278528,
+     "sha256": "e1b6741bfeaa5429d89e348037a0be3574894aad04f2705d1dfee816c79f4bd6"
+    }
+   ]
+  },
+  {
+   "id": "vcv-gaunaadditive",
+   "name": "Gauna Additive",
+   "kind": "Oscillator · Additive · Polyphonic",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "instruments",
+   "family": "voices",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-gaunaadr",
+   "name": "Gauna ADR",
+   "kind": "Envelope generator · Polyphonic",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "modulators",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-gaunaadsr",
+   "name": "Gauna ADSR",
+   "kind": "Envelope generator · Polyphonic",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "modulators",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-gaunachaos",
+   "name": "Gauna Chaos",
+   "kind": "Low-frequency oscillator · Random · Noise · Panning · Utility",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "modulators",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-gaunadelay",
+   "name": "Gauna Delay",
+   "kind": "Delay · Effect · Utility",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "processors",
+   "family": "treatment",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-gaunadrum",
+   "name": "Gauna Drum",
+   "kind": "Envelope generator · Drum · Percussion",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "modulators",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-gaunafold",
+   "name": "Gauna Fold",
+   "kind": "Waveshaper · Distortion · Effect · Polyphonic",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "processors",
+   "family": "treatment",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-gaunagendy",
+   "name": "Gauna Gendy",
+   "kind": "Oscillator · Noise · Random · Synth Voice",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "instruments",
+   "family": "voices",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-gaunamodal",
+   "name": "Gauna Modal",
+   "kind": "Physical Modeling · Synth Voice · Additive · Percussion",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "instruments",
+   "family": "physical",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-gaunanoise",
+   "name": "Gauna Noise",
+   "kind": "Noise · Random · LFO · Oscillator · Polyphonic",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "instruments",
+   "family": "voices",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-gaunapulsar",
+   "name": "Gauna Pulsar",
+   "kind": "Oscillator · Granular · Synth Voice",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "instruments",
+   "family": "voices",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-gaunarules",
+   "name": "Gauna Rules",
+   "kind": "Sequencer · Random · Quantizer · Utility",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "modulators",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-gaunasampler",
+   "name": "Gauna Sampler",
+   "kind": "Sampler · Polyphonic · Sound Stage",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "instruments",
+   "family": "granular",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-gaunascan",
+   "name": "Gauna Scan",
+   "kind": "Oscillator · Physical Modeling · Synth Voice · Waveshaper",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "instruments",
+   "family": "voices",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-gaunaseq",
+   "name": "Gauna Seq",
+   "kind": "Sequencer · Random · LFO · Utility · Quantizer",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "modulators",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-gaunashaper",
+   "name": "Gauna Shaper",
+   "kind": "Distortion · Waveshaper · Effect · Dynamics · Polyphonic",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "processors",
+   "family": "treatment",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-gaunaspettro",
+   "name": "Gauna Spectrum",
+   "kind": "Effect · Spectral · Granular · Utility",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "instruments",
+   "family": "granular",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-gaunastring",
+   "name": "Gauna String",
+   "kind": "Physical Modeling · Synth Voice · Oscillator",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "instruments",
+   "family": "physical",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-gaunasync",
+   "name": "Gauna Sync",
+   "kind": "Oscillator · VCO · Polyphonic · Chaos · Physical modeling",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "instruments",
+   "family": "voices",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-gaunautility",
+   "name": "Gauna Utility",
+   "kind": "Mixer · VCA · Polyphonic · Utility · Controller · Quantizer · Tuner",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "processors",
+   "family": "sum",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-gaunavca",
+   "name": "Gauna VCA",
+   "kind": "VCA · Polyphonic · Low-pass gate · Filter · Effect",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "processors",
+   "family": "sum",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-gaunavcf",
+   "name": "Gauna VCF",
+   "kind": "Filter · Effect · Equalizer · Utility",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "processors",
+   "family": "treatment",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-gaunaxover",
+   "name": "Gauna Xover",
+   "kind": "Filter · Utility · Effect · Equalizer · Polyphonic",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "processors",
+   "family": "treatment",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-granularcloud",
+   "name": "GaunaGranulator",
+   "kind": "Granular · Sampler · Effect · Synth Voice",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "instruments",
+   "family": "granular",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "juce-gaunagenesi",
+   "name": "Genesis",
+   "kind": "Synthesizer",
+   "description": "Multi-engine synthesizer: eleven engines on two layers per voice, per-voice modulation, effects on the output and 26 factory presets, 16 voices",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "instruments",
+   "family": "synths",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "coming soon",
+   "version": null,
+   "systems": [],
+   "formats": [],
+   "licence": "Free while in beta · closed source",
+   "install_with": null,
+   "downloads": []
+  },
+  {
+   "id": "vcv-granularkarplusmodel",
+   "name": "Granular Karplus Model",
+   "kind": "Granular · Physical Modeling · Sampler · Effect · Synth Voice",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "instruments",
+   "family": "granular",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "juce-gaunalivella",
+   "name": "Limes",
+   "kind": "Limiter",
+   "description": "Limiter with lookahead and true peak detector",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.3-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Limes-0.1.3-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Limes-0.1.3-beta-macOS.pkg",
+     "bytes": 17329912,
+     "sha256": "141f4aff8380fe9a8f806208650d95594f2bfea0649de3fc61c64e5be0f91ed8"
+    },
+    {
+     "system": "linux",
+     "file": "Limes-0.1.3-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Limes-0.1.3-beta-linux-x86_64.tar.gz",
+     "bytes": 7679528,
+     "sha256": "fd772b02b88aa16f3f72a4cb05851169bf04260587135a8e4a28e982d209dd87"
+    },
+    {
+     "system": "windows",
+     "file": "Limes-0.1.3-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Limes-0.1.3-beta-windows-x86_64.msi",
+     "bytes": 8012800,
+     "sha256": "b3200fb5b1c71287091e8a386bc1a1e6206b1c47ed042cfe4e500a7580814e1e"
+    }
+   ]
+  },
+  {
+   "id": "juce-gaunalente",
+   "name": "Mensura",
+   "kind": "Analyzer · Stereo",
+   "description": "Analysis: correlation, goniometer, loudness, spectrum and levels, switchable one by one, and a loudness-matched A/B against a reference track",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.3-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Mensura-0.1.3-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Mensura-0.1.3-beta-macOS.pkg",
+     "bytes": 21639966,
+     "sha256": "fab525dc44204111213f3503bb97646482a375dbfd690e9d71208c7495ec0f83"
+    },
+    {
+     "system": "linux",
+     "file": "Mensura-0.1.3-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Mensura-0.1.3-beta-linux-x86_64.tar.gz",
+     "bytes": 9407682,
+     "sha256": "09c9c2cce1d1d0da4840d5fb964b9566feb42c673766dceecbb68b530e7e62cb"
+    },
+    {
+     "system": "windows",
+     "file": "Mensura-0.1.3-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Mensura-0.1.3-beta-windows-x86_64.msi",
+     "bytes": 9732608,
+     "sha256": "add3b5b729bae2c8869f44b120291a47f53566a34408f3eeed6a18579e012b79"
+    }
+   ]
+  },
+  {
+   "id": "juce-gaunabriglia",
+   "name": "Moderator",
+   "kind": "Compressor · Expander · Gate · Limiter",
+   "description": "Compressor and expander, upward and downward, on a single curve",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.3-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Moderator-0.1.3-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Moderator-0.1.3-beta-macOS.pkg",
+     "bytes": 17831997,
+     "sha256": "6660bc83a2cece2290d753206d096727adbc7d4ca84dc556ac4f51d7f5b78843"
+    },
+    {
+     "system": "linux",
+     "file": "Moderator-0.1.3-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Moderator-0.1.3-beta-linux-x86_64.tar.gz",
+     "bytes": 7879851,
+     "sha256": "f1f03bedf995d62d704c1404074b1c711da00ee230a3e1c15fb2810682b0ac42"
+    },
+    {
+     "system": "windows",
+     "file": "Moderator-0.1.3-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Moderator-0.1.3-beta-windows-x86_64.msi",
+     "bytes": 8218624,
+     "sha256": "fbed7b207674d17c2a1bfb1f04fd363047f7c0c2ebc4b2a74259a326679ddf44"
+    }
+   ]
+  },
+  {
+   "id": "juce-gaunamodo",
+   "name": "Modus",
+   "kind": "MIDI effect",
+   "description": "MIDI effect: scale quantizer, chord generator, arpeggiator and phrase sequencer",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.1-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Modus-0.1.1-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Modus-0.1.1-beta-macOS.pkg",
+     "bytes": 17174429,
+     "sha256": "8083013d4d1a7941a42d769ec3d0105a55ebd91e5bed63bf6634f82a470fb6bf"
+    },
+    {
+     "system": "linux",
+     "file": "Modus-0.1.1-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Modus-0.1.1-beta-linux-x86_64.tar.gz",
+     "bytes": 7616610,
+     "sha256": "5ebf9a3e4b3e04759f0706434ac50b63b6c338db229d8c4cb98e1775e52ce345"
+    },
+    {
+     "system": "windows",
+     "file": "Modus-0.1.1-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Modus-0.1.1-beta-windows-x86_64.msi",
+     "bytes": 7954944,
+     "sha256": "668ce4c7d6b4501c32b5df577928611866050a9b4a33bcb4f066a9b037a2bc94"
+    }
+   ]
+  },
+  {
+   "id": "juce-gaunacaleidoscopio",
+   "name": "Multitudo",
+   "kind": "Chorus · Flanger · Phaser · Tremolo",
+   "description": "Modulation multi-effect: 8 slots on a grid, with a return matrix and tempo modulators",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.3-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Multitudo-0.1.3-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Multitudo-0.1.3-beta-macOS.pkg",
+     "bytes": 17969456,
+     "sha256": "5b8c3aa6d6860135d3b22f19293efda258362f6756c0b896a62950383187bf06"
+    },
+    {
+     "system": "linux",
+     "file": "Multitudo-0.1.3-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Multitudo-0.1.3-beta-linux-x86_64.tar.gz",
+     "bytes": 7960539,
+     "sha256": "7d6acd336510be88a0739bc4be2efdc404f9f32139d361bffd36eb69dd5ec05c"
+    },
+    {
+     "system": "windows",
+     "file": "Multitudo-0.1.3-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Multitudo-0.1.3-beta-windows-x86_64.msi",
+     "bytes": 8293376,
+     "sha256": "e3e75a02a680627f2d82be58fbcd2fdb841ff59b2eeab519d7c60006c3f91c87"
+    }
+   ]
+  },
+  {
+   "id": "vcv-nemocbites",
+   "name": "nemo nemini cbites",
+   "kind": "Oscillator · Noise · Reverb · Effect · Stereo",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "instruments",
+   "family": "voices",
+   "also_in": [],
+   "author": "Alessandro Nemo Duma",
+   "status": "test version",
+   "version": "2.1.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "CC0-1.0",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-nemoiirs",
+   "name": "nemo nemini iirs",
+   "kind": "Filter",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "processors",
+   "family": "treatment",
+   "also_in": [],
+   "author": "Alessandro Nemo Duma",
+   "status": "test version",
+   "version": "2.1.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "CC0-1.0",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "juce-gaunapialla",
+   "name": "Norma",
+   "kind": "Equalizer",
+   "description": "Eight-band parametric equalizer, with the true curve and the spectrum",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.3-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Norma-0.1.3-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Norma-0.1.3-beta-macOS.pkg",
+     "bytes": 22304542,
+     "sha256": "61228df6bcf6fd8cec21eee2d0432eee7fb56aabdf54fc5abec7b00714b16c52"
+    },
+    {
+     "system": "linux",
+     "file": "Norma-0.1.3-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Norma-0.1.3-beta-linux-x86_64.tar.gz",
+     "bytes": 9695298,
+     "sha256": "4f88de1c2dc677aaaee90a2bfae789758657036dd9cfe88caf918569869f2b4a"
+    },
+    {
+     "system": "windows",
+     "file": "Norma-0.1.3-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Norma-0.1.3-beta-windows-x86_64.msi",
+     "bytes": 10046464,
+     "sha256": "2e789ee74fa5a5a22c591451096d503e7e61889085aa10e39c7759513a457c56"
+    }
+   ]
+  },
+  {
+   "id": "notegraph",
+   "name": "NoteGraph",
+   "kind": "Score editor",
+   "description": "Opens MusicXML and MIDI, engraves the score, lets you correct it with mouse and keyboard, plays it back and exports MusicXML and MIDI",
+   "section": "apps",
+   "leaf": "apps",
+   "group": null,
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "coming soon",
+   "version": null,
+   "systems": [],
+   "formats": [],
+   "licence": "",
+   "install_with": null,
+   "downloads": []
+  },
+  {
+   "id": "pdgraph",
+   "name": "PDGraph",
+   "kind": "Pure Data plugin",
+   "description": "Pure Data inside your DAW: PDGraph is the instrument, PDGraph FX the effect, in VST3, AU and CLAP. Pd inside, unchanged",
+   "section": "languages",
+   "leaf": "languages",
+   "group": null,
+   "family": null,
+   "also_in": [
+    "apps"
+   ],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "0.1.3",
+   "systems": [
+    "macos"
+   ],
+   "formats": [],
+   "licence": "GPL-3.0",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "PDGraph-0.1.3-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.3-macOS.pkg",
+     "bytes": 105057867,
+     "sha256": "b77a59ae42c55212c31d8969808002a098bdad687a1fe774562f544c0c10bbbe"
+    }
+   ],
+   "original": {
+    "name": "Pure Data",
+    "author": "Miller Puckette and others",
+    "url": "https://msp.ucsd.edu/software.html"
+   },
+   "source_code": "https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.3-source.tar.gz"
+  },
+  {
+   "id": "juce-gaunapendolo",
+   "name": "Pendulum",
+   "kind": "Tremolo",
+   "description": "Tempo-synced tremolo and auto-pan",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.2-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Pendulum-0.1.2-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Pendulum-0.1.2-beta-macOS.pkg",
+     "bytes": 17252368,
+     "sha256": "e00f98583b534799a5e50578e848639cb6d0d987999b26c47792489d4fd12bdc"
+    },
+    {
+     "system": "linux",
+     "file": "Pendulum-0.1.2-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Pendulum-0.1.2-beta-linux-x86_64.tar.gz",
+     "bytes": 7643638,
+     "sha256": "0aed002402f510e36492e328b602642cd8ed56d632d26fc506e3735bd8957c6c"
+    },
+    {
+     "system": "windows",
+     "file": "Pendulum-0.1.2-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Pendulum-0.1.2-beta-windows-x86_64.msi",
+     "bytes": 7981056,
+     "sha256": "b646827991951e3d1e038ea9ccb722516f6e4cdc46ffde6dab291d896e1103df"
+    }
+   ]
+  },
+  {
+   "id": "juce-gaunamaschera",
+   "name": "Persona",
+   "kind": "Pitch-correction · Pitch-shifter · Note-detector",
+   "description": "Voice processor: pitch correction to a scale or MIDI, four harmony voices, formant shift, band vocoder with sidechain or synth carrier, voice transforms, audio to MIDI",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.2-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Persona-0.1.2-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Persona-0.1.2-beta-macOS.pkg",
+     "bytes": 17787295,
+     "sha256": "ea8ba9bbcccef5aaa11548838b856a5a5cbf81dbb06951fa3a53611c85fb36cb"
+    },
+    {
+     "system": "linux",
+     "file": "Persona-0.1.2-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Persona-0.1.2-beta-linux-x86_64.tar.gz",
+     "bytes": 7875841,
+     "sha256": "b5035ef79773bf155cc6927ff7b9467b6b5ccaca871f5a89600750ad912f890c"
+    },
+    {
+     "system": "windows",
+     "file": "Persona-0.1.2-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Persona-0.1.2-beta-windows-x86_64.msi",
+     "bytes": 8224256,
+     "sha256": "253e73d45cf021406926f55424e9f6625266a0c1f2bbca01f928cf50bf900897"
+    }
+   ]
+  },
+  {
+   "id": "juce-gaunamaglio",
+   "name": "Pulsus",
+   "kind": "Sampler",
+   "description": "Drum sampler: sixteen pads with level, tune, decay, filter, pan and choke groups",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "instruments",
+   "family": "samplers",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.2-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Pulsus-0.1.2-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Pulsus-0.1.2-beta-macOS.pkg",
+     "bytes": 22303506,
+     "sha256": "85d95a669cd1cefb6216ef4ffcc7ba4b1ed6d3f056a6aea2f93c1bd53a691711"
+    },
+    {
+     "system": "linux",
+     "file": "Pulsus-0.1.2-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Pulsus-0.1.2-beta-linux-x86_64.tar.gz",
+     "bytes": 9717888,
+     "sha256": "83d4125a15567cfa3dfc2c0e90a1f5e657da5f706ec3e9ab056ebc836ac05f98"
+    },
+    {
+     "system": "windows",
+     "file": "Pulsus-0.1.2-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Pulsus-0.1.2-beta-windows-x86_64.msi",
+     "bytes": 10023936,
+     "sha256": "f6aa1be2aa4b8fbf65e3dfd671c5d18b5104098dcfe0cc2787acb305fd8066af"
+    }
+   ]
+  },
+  {
+   "id": "juce-gaunabrina",
+   "name": "Rigor",
+   "kind": "Audio effect",
+   "description": "Spectral freeze and blur",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.2-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Rigor-0.1.2-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Rigor-0.1.2-beta-macOS.pkg",
+     "bytes": 17491227,
+     "sha256": "00794607a9e622c581411cfab2a4ae3ad30d3a4c6708106d67c732bb99f2777a"
+    },
+    {
+     "system": "linux",
+     "file": "Rigor-0.1.2-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Rigor-0.1.2-beta-linux-x86_64.tar.gz",
+     "bytes": 7739565,
+     "sha256": "01e7d6b94a26c50a8558e2b76e66546a5731d8c9ffaae97bae3d6d97d583ccc2"
+    },
+    {
+     "system": "windows",
+     "file": "Rigor-0.1.2-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Rigor-0.1.2-beta-windows-x86_64.msi",
+     "bytes": 8058368,
+     "sha256": "f26092b6b42139375c6e5ffe4e773aaaaf3d031beb42a53c812ad6b1b77662c3"
+    }
+   ]
+  },
+  {
+   "id": "juce-gaunafield",
+   "name": "Seges",
+   "kind": "Noise",
+   "description": "Texture generator on the procedural fields of the Gauna suite",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "instruments",
+   "family": "synths",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.2-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Seges-0.1.2-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Seges-0.1.2-beta-macOS.pkg",
+     "bytes": 17292171,
+     "sha256": "78d429189721d7eba5cf8dca499252a99197d35ae7ad86d76aefdc5fb53fb01b"
+    },
+    {
+     "system": "linux",
+     "file": "Seges-0.1.2-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Seges-0.1.2-beta-linux-x86_64.tar.gz",
+     "bytes": 7657288,
+     "sha256": "7225ebaafa3a38a39b9138b1a827c5c2550af4d7d2c2b9af832e6078575d9161"
+    },
+    {
+     "system": "windows",
+     "file": "Seges-0.1.2-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Seges-0.1.2-beta-windows-x86_64.msi",
+     "bytes": 7980544,
+     "sha256": "acd33cef50a28db315ab7583ae2622ab965e007dfb55814cffc38ab3b9e75016"
+    }
+   ]
+  },
+  {
+   "id": "juce-gaunalima",
+   "name": "Sibilus",
+   "kind": "De-esser · Compressor",
+   "description": "De-esser: wide band or split band, with a filtered detector",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.2-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Sibilus-0.1.2-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sibilus-0.1.2-beta-macOS.pkg",
+     "bytes": 17365412,
+     "sha256": "dc052bdeb538e81d1a0bb2e1aa17cfbddce7c28f5380dfdb1982161b3c39ef2b"
+    },
+    {
+     "system": "linux",
+     "file": "Sibilus-0.1.2-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sibilus-0.1.2-beta-linux-x86_64.tar.gz",
+     "bytes": 7704875,
+     "sha256": "65de55c028e22a07e452f1d0ebf1e1675a7c5d940fa3e509b5be242d5ad3b09e"
+    },
+    {
+     "system": "windows",
+     "file": "Sibilus-0.1.2-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sibilus-0.1.2-beta-windows-x86_64.msi",
+     "bytes": 8025088,
+     "sha256": "ab815c5b918230f3be18aa9a7c0c4af58cc8b7bbb3571f7fdef05170aff5594e"
+    }
+   ]
+  },
+  {
+   "id": "juce-gaunaventaglio",
+   "name": "Siparium",
+   "kind": "Surround · Ambisonic",
+   "description": "The decoder: a scene back to speakers or headphones, with stereo upmix and surround downmix",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.3-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Siparium-0.1.3-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Siparium-0.1.3-beta-macOS.pkg",
+     "bytes": 17399073,
+     "sha256": "b450ce4ac8a928f362a3f858d81ed8f0ad676cb2a5b5c0b6c06bb6b6612965d6"
+    },
+    {
+     "system": "linux",
+     "file": "Siparium-0.1.3-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Siparium-0.1.3-beta-linux-x86_64.tar.gz",
+     "bytes": 7695756,
+     "sha256": "99b66dee9472870524cbc9d3ea94b0950b4a2338b08ffd00be4486141c46dbac"
+    },
+    {
+     "system": "windows",
+     "file": "Siparium-0.1.3-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Siparium-0.1.3-beta-windows-x86_64.msi",
+     "bytes": 8043008,
+     "sha256": "064ad675f12d6f7ad04fb79eca26e8863871f8b9512b00ebf3fb4b2741cd5198"
+    }
+   ]
+  },
+  {
+   "id": "juce-gaunabussola",
+   "name": "Situs",
+   "kind": "Surround · Ambisonic",
+   "description": "The panner: a source becomes a scene",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.2-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Situs-0.1.2-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Situs-0.1.2-beta-macOS.pkg",
+     "bytes": 17243216,
+     "sha256": "ba9d607eb4a1f15c453a822544b7ce2aea048bc2233f7458810a55dedb9f8de8"
+    },
+    {
+     "system": "linux",
+     "file": "Situs-0.1.2-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Situs-0.1.2-beta-linux-x86_64.tar.gz",
+     "bytes": 7639895,
+     "sha256": "80d896b7b2af54fa346bea6583a16ee1edf3042d51604ffa142a38ab3c8610ee"
+    },
+    {
+     "system": "windows",
+     "file": "Situs-0.1.2-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Situs-0.1.2-beta-windows-x86_64.msi",
+     "bytes": 7972352,
+     "sha256": "09b362a58a5a09d406d61bfddeb5f5ed02cf5e101ed2b7deda4ee738605dcb46"
+    }
+   ]
+  },
+  {
+   "id": "juce-gaunasonda",
+   "name": "Sonda",
+   "kind": "Sampler",
+   "description": "Multisample sampler with key zones: five playback modes, grains and string",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "instruments",
+   "family": "samplers",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.2-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Sonda-0.1.2-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sonda-0.1.2-beta-macOS.pkg",
+     "bytes": 24056957,
+     "sha256": "e34e2e7702f2dda6f255a7a2d7a5e7365b0d5834ae92ca338c9d983bbe3026f6"
+    },
+    {
+     "system": "linux",
+     "file": "Sonda-0.1.2-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sonda-0.1.2-beta-linux-x86_64.tar.gz",
+     "bytes": 10435371,
+     "sha256": "329e59ff25afa7d4833b3a82e929c8864fc748754e234c6f7b88242172f5b994"
+    },
+    {
+     "system": "windows",
+     "file": "Sonda-0.1.2-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sonda-0.1.2-beta-windows-x86_64.msi",
+     "bytes": 10695680,
+     "sha256": "1ba3bc251c68187e66e2a2af0354c38db1c16215e0716bdb7e48f2a6930c796c"
+    }
+   ]
+  },
+  {
+   "id": "sonographic",
+   "name": "SonoGraphic",
+   "kind": "Listening analysis for the classroom",
+   "description": "Draw what you hear: sonogram and listening score, with Smalley's and Schaeffer's terms. In the browser, offline too; in Italian",
+   "section": "apps",
+   "leaf": "apps",
+   "group": null,
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "commit-0cd34266",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "MIT",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "browser",
+     "file": "SonoGraphic.zip",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/SonoGraphic.zip"
+    }
+   ],
+   "source_code": "https://github.com/Graph-Software/downloads/releases/download/apps/SonoGraphic-source.zip"
+  },
+  {
+   "id": "juce-gaunatelaio",
+   "name": "Tabula",
+   "kind": "Synthesizer",
+   "description": "Modular slot environment: the graph is the model, the interface a view",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "instruments",
+   "family": "synths",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.3-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Tabula-0.1.3-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tabula-0.1.3-beta-macOS.pkg",
+     "bytes": 21696176,
+     "sha256": "8e57b57e5f728ea0b86903b03340bb39385ac909c756337a27c8186221b90fe7"
+    },
+    {
+     "system": "linux",
+     "file": "Tabula-0.1.3-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tabula-0.1.3-beta-linux-x86_64.tar.gz",
+     "bytes": 9543711,
+     "sha256": "1579416992c12cdc94e2ac6862720777c7b5eb6b43e7ca9a2b32cdd23c8567bd"
+    },
+    {
+     "system": "windows",
+     "file": "Tabula-0.1.3-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tabula-0.1.3-beta-windows-x86_64.msi",
+     "bytes": 9802752,
+     "sha256": "3a174dbc68d3af287c1d34a29cc55c9dd25191ec3092514dec483fa329b7a1c3"
+    }
+   ]
+  },
+  {
+   "id": "juce-gaunaterso",
+   "name": "Tersus",
+   "kind": "Restoration",
+   "description": "Audio restoration: de-clip, de-click, de-hum, denoise with a learned noise profile, and dereverb",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.1-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Tersus-0.1.1-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tersus-0.1.1-beta-macOS.pkg",
+     "bytes": 17463006,
+     "sha256": "6ae5229c7f37c8e4c40bca65793d56fd731d60a53c7dc0cd8a3e79fba386a170"
+    },
+    {
+     "system": "linux",
+     "file": "Tersus-0.1.1-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tersus-0.1.1-beta-linux-x86_64.tar.gz",
+     "bytes": 7737483,
+     "sha256": "859ecb73eb7f5712afa50a537b29f59b6ef3f115bbcf71a39903c385c82969a8"
+    },
+    {
+     "system": "windows",
+     "file": "Tersus-0.1.1-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tersus-0.1.1-beta-windows-x86_64.msi",
+     "bytes": 8069120,
+     "sha256": "fe4aa6ce76d0944bb80606858800422d0ea98b1320cd4c99dbfba2e67db838f0"
+    }
+   ]
+  },
+  {
+   "id": "vcv-vectorphaselfo",
+   "name": "Vector Phase LFO",
+   "kind": "LFO · Low-frequency oscillator · Polyphonic · Wavetable",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "modulators",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  },
+  {
+   "id": "vcv-vectorphaseoscillator",
+   "name": "Vector Phase Oscillator",
+   "kind": "Oscillator · VCO · Wavetable · Synth Voice",
+   "description": "",
+   "section": "modules",
+   "leaf": "vcv-plugins",
+   "group": "instruments",
+   "family": "voices",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "test version",
+   "version": "2.0.0",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "formats": [],
+   "licence": "Free · closed source",
+   "install_with": "ControlGraph",
+   "downloads": []
+  }
+ ]
+}

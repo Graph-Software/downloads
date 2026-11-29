@@ -1,0 +1,23 @@
+# Graph Software — downloads
+
+> Audio software by Graph: plugins, modules for VCV Rack, languages for sound programming and apps, for macOS, Windows and Linux.
+
+Base URL: https://raw.githubusercontent.com/Graph-Software/downloads/main/
+
+Install everything with ControlGraph, the download manager: it checks the signature of every file. Every product is free to download and install, without an account. Graph Software is made by Gauna — Francesco Gauna Rizzo, programmer and founder.
+
+## Docs
+
+- [README](README.md): Start here: ControlGraph for each system, and the sections
+- [catalog.json](catalog.json): Every product with its version, systems, licence and files
+- [Apps](apps/README.md): Programs to use on their own.
+- [Plugins](plugins/README.md): Plugins for your DAW.
+- [Modules](modules/README.md): Modules for VCV Rack.
+- [Languages](languages/README.md): Languages for sound programming.
+- [Libraries](libraries/README.md): Wavetables, presets and sounds.
+
+## Optional
+
+- [Italiano](README.it.md): The same pages in Italian
+- [SECURITY](SECURITY.md): How to report a security problem
+- [Gauna](https://github.com/gaunamusic): The author

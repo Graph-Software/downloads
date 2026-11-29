@@ -1,0 +1,101 @@
+name: "Problem"
+description: "Something does not work as it should"
+labels: ["problem"]
+body:
+  - type: dropdown
+    id: product
+    attributes:
+      label: "Product"
+      options:
+        - "AKWF — Adventure Kid Waveforms"
+        - "Amplus"
+        - "Camera"
+        - "Clinamen"
+        - "ControlGraph"
+        - "CSGraph"
+        - "Csound"
+        - "Discrimen"
+        - "Dual Stage ADSR"
+        - "Exemplar"
+        - "Fornax"
+        - "Gauna Additive"
+        - "Gauna ADR"
+        - "Gauna ADSR"
+        - "Gauna Chaos"
+        - "Gauna Delay"
+        - "Gauna Drum"
+        - "Gauna Fold"
+        - "Gauna Gendy"
+        - "Gauna Modal"
+        - "Gauna Noise"
+        - "Gauna Pulsar"
+        - "Gauna Rules"
+        - "Gauna Sampler"
+        - "Gauna Scan"
+        - "Gauna Seq"
+        - "Gauna Shaper"
+        - "Gauna Spectrum"
+        - "Gauna String"
+        - "Gauna Sync"
+        - "Gauna Utility"
+        - "Gauna VCA"
+        - "Gauna VCF"
+        - "Gauna Xover"
+        - "GaunaGranulator"
+        - "Granular Karplus Model"
+        - "Limes"
+        - "Mensura"
+        - "Moderator"
+        - "Modus"
+        - "Multitudo"
+        - "nemo nemini cbites"
+        - "nemo nemini iirs"
+        - "Norma"
+        - "PDGraph"
+        - "Pendulum"
+        - "Persona"
+        - "Pulsus"
+        - "Rigor"
+        - "Seges"
+        - "Sibilus"
+        - "Siparium"
+        - "Situs"
+        - "Sonda"
+        - "SonoGraphic"
+        - "Tabula"
+        - "Tersus"
+        - "Vector Phase LFO"
+        - "Vector Phase Oscillator"
+        - "Other"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Version"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: "Your computer"
+      options:
+        - "macOS, Apple silicon"
+        - "macOS, Intel"
+        - "Windows, x64"
+        - "Windows, ARM64"
+        - "Linux, x86_64"
+        - "Linux, arm64"
+    validations:
+      required: true
+  - type: input
+    id: host
+    attributes:
+      label: "DAW or host, with its version"
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happens"
+      description: "What you did, what you expected, what happened instead"
+    validations:
+      required: true
