@@ -19,13 +19,13 @@ Download ControlGraph, open it, and install everything else from inside it. It c
 
 | Your computer | Download |
 |---|---|
-| macOS 11 or later, Apple silicon | [ControlGraph-0.1.8-arm64.dmg](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.8-arm64.dmg) |
-| macOS 11 or later, Apple silicon or Intel | [ControlGraph-0.1.8-universal.dmg](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.8-universal.dmg) |
-| macOS 10.13 or later, Intel | [ControlGraph-0.1.8-legacy.dmg](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.8-legacy.dmg) |
+| macOS 11 or later, Apple silicon | [ControlGraph-0.1.9-arm64.dmg](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.9-arm64.dmg) |
+| macOS 11 or later, Apple silicon or Intel | [ControlGraph-0.1.9-universal.dmg](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.9-universal.dmg) |
+| macOS 10.13 or later, Intel | [ControlGraph-0.1.9-legacy.dmg](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.9-legacy.dmg) |
 | Linux, x86_64 (glibc 2.35 or later, as in Ubuntu 22.04) | [ControlGraph-x86_64.AppImage](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-x86_64.AppImage) |
 | Linux, arm64 (glibc 2.35 or later, as in Ubuntu 22.04) | [ControlGraph-arm64.AppImage](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-arm64.AppImage) |
-| Windows 10 or 11, x64 | [ControlGraph-0.1.8-x64.msi](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.8-x64.msi) |
-| Windows 11, ARM64 | [ControlGraph-0.1.8-arm64.msi](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.8-arm64.msi) |
+| Windows 10 or 11, x64 | [ControlGraph-0.1.9-x64.msi](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.9-x64.msi) |
+| Windows 11, ARM64 | [ControlGraph-0.1.9-arm64.msi](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.9-arm64.msi) |
 
 - **macOS**: the app is not signed with an Apple Developer ID yet, so the first time macOS stops it. Open System Settings › Privacy & Security, and click «Open Anyway».
 - **Windows**: the installer is not signed yet, so SmartScreen warns you. Click «More info», then «Run anyway».
