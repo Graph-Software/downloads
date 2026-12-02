@@ -238,7 +238,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "test version",
-   "version": "0.1.9",
+   "version": "0.1.10",
    "systems": [
     "macos",
     "linux",
@@ -250,22 +250,22 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "ControlGraph-0.1.9-arm64.dmg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.9-arm64.dmg",
+     "file": "ControlGraph-0.1.10-arm64.dmg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.10-arm64.dmg",
      "for": "macOS 11 or later, Apple silicon",
      "for_it": "macOS 11 o più nuovo, Apple silicon"
     },
     {
      "system": "macos",
-     "file": "ControlGraph-0.1.9-universal.dmg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.9-universal.dmg",
+     "file": "ControlGraph-0.1.10-universal.dmg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.10-universal.dmg",
      "for": "macOS 11 or later, Apple silicon or Intel",
      "for_it": "macOS 11 o più nuovo, Apple silicon o Intel"
     },
     {
      "system": "macos",
-     "file": "ControlGraph-0.1.9-legacy.dmg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.9-legacy.dmg",
+     "file": "ControlGraph-0.1.10-legacy.dmg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.10-legacy.dmg",
      "for": "macOS 10.13 or later, Intel",
      "for_it": "macOS 10.13 o più nuovo, Intel"
     },
@@ -285,15 +285,15 @@
     },
     {
      "system": "windows",
-     "file": "ControlGraph-0.1.9-x64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.9-x64.msi",
+     "file": "ControlGraph-0.1.10-x64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.10-x64.msi",
      "for": "Windows 10 or 11, x64",
      "for_it": "Windows 10 o 11, x64"
     },
     {
      "system": "windows",
-     "file": "ControlGraph-0.1.9-arm64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.9-arm64.msi",
+     "file": "ControlGraph-0.1.10-arm64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.10-arm64.msi",
      "for": "Windows 11, ARM64",
      "for_it": "Windows 11, ARM64"
     }
@@ -1529,7 +1529,7 @@
    ],
    "author": "Francesco Gauna Rizzo",
    "status": "test version",
-   "version": "0.1.3",
+   "version": "0.1.4",
    "systems": [
     "macos"
    ],
@@ -1539,10 +1539,17 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "PDGraph-0.1.3-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.3-macOS.pkg",
-     "bytes": 105057867,
-     "sha256": "b77a59ae42c55212c31d8969808002a098bdad687a1fe774562f544c0c10bbbe"
+     "file": "PDGraph-0.1.4-macOS-app.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.4-macOS-app.pkg",
+     "bytes": 18645439,
+     "sha256": "f7815b0320fcc681780db8b23577a09c9551c41d97ccffc9c7212802fc5185dc"
+    },
+    {
+     "system": "macos",
+     "file": "PDGraph-0.1.4-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.4-macOS.pkg",
+     "bytes": 105564284,
+     "sha256": "ac902c7d6310655e59b0914076fd7a06828f4352153a9498414553f563d7f8a4"
     }
    ],
    "original": {
@@ -1550,7 +1557,7 @@
     "author": "Miller Puckette and others",
     "url": "https://msp.ucsd.edu/software.html"
    },
-   "source_code": "https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.3-source.tar.gz"
+   "source_code": "https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.4-source.tar.gz"
   },
   {
    "id": "juce-gaunapendolo",
