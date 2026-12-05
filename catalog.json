@@ -138,7 +138,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.3-beta",
+   "version": "0.1.4-beta",
    "systems": [
     "macos",
     "linux",
@@ -155,24 +155,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Camera-0.1.3-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Camera-0.1.3-beta-macOS.pkg",
-     "bytes": 17590785,
-     "sha256": "de9672075f49c7a530806a3b0d8d8cbcbd45338eaa325fcce5216536b1e1af65"
+     "file": "Camera-0.1.4-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Camera-0.1.4-beta-macOS.pkg",
+     "bytes": 17786545,
+     "sha256": "5fe5ffee61ec3869b16e270677bdc3142f6d4e5a3a36d0f5f35cae0b19c8c2b0"
     },
     {
      "system": "linux",
-     "file": "Camera-0.1.3-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Camera-0.1.3-beta-linux-x86_64.tar.gz",
-     "bytes": 7791732,
-     "sha256": "bf1c73f093b7d2a4fd5bf2fb3ff3bd7c48ea39cc2cb8011ea25fc6cc291bd11d"
+     "file": "Camera-0.1.4-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Camera-0.1.4-beta-linux-x86_64.tar.gz",
+     "bytes": 7876046,
+     "sha256": "f93d1e4910ec7c6d0ffe41ce4ed88b3cf0e125d18d376dd10b60d2fe9f80cb59"
     },
     {
      "system": "windows",
-     "file": "Camera-0.1.3-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Camera-0.1.3-beta-windows-x86_64.msi",
-     "bytes": 8129536,
-     "sha256": "dfb86d72edd79c103e658e9b3a2daa0b8c8b954a09cef092bbac742c53f18bec"
+     "file": "Camera-0.1.4-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Camera-0.1.4-beta-windows-x86_64.msi",
+     "bytes": 8230912,
+     "sha256": "73cf68e482bd939f1c6087c9d19197c7b361dc541b11132bfa8f5a888061ca94"
     }
    ]
   },
@@ -188,7 +188,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.3-beta",
+   "version": "0.1.4-beta",
    "systems": [
     "macos",
     "linux",
@@ -205,24 +205,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Clinamen-0.1.3-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Clinamen-0.1.3-beta-macOS.pkg",
-     "bytes": 18139907,
-     "sha256": "af940ec192fe5e58d1d774e9c71fd5cf5d80946313cf4772491c4e12c8a6075c"
+     "file": "Clinamen-0.1.4-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Clinamen-0.1.4-beta-macOS.pkg",
+     "bytes": 18331574,
+     "sha256": "ebcef279ad360945c8c1570193ff418f83f0ee1e5d4641465f9ce31865fc685f"
     },
     {
      "system": "linux",
-     "file": "Clinamen-0.1.3-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Clinamen-0.1.3-beta-linux-x86_64.tar.gz",
-     "bytes": 8074829,
-     "sha256": "c6ce833d6248fcb7b744c76d9f85e1d56345614f2783b629e31bc13f1aa09b69"
+     "file": "Clinamen-0.1.4-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Clinamen-0.1.4-beta-linux-x86_64.tar.gz",
+     "bytes": 8154872,
+     "sha256": "059cc35e7e54be623248e3caed802b425c8b82d64735d4574815eec08ec96663"
     },
     {
      "system": "windows",
-     "file": "Clinamen-0.1.3-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Clinamen-0.1.3-beta-windows-x86_64.msi",
-     "bytes": 8491008,
-     "sha256": "a8d218ee4f8e5630effd8bbfdd8203b68487e562ea97106f3c41323f613cd848"
+     "file": "Clinamen-0.1.4-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Clinamen-0.1.4-beta-windows-x86_64.msi",
+     "bytes": 8598528,
+     "sha256": "d3565c3715553bc22c82b20c5f8ff8a81c2b5166366bfe056c4a975315d5e2dd"
     }
    ]
   },
@@ -371,7 +371,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.3-beta",
+   "version": "0.1.4-beta",
    "systems": [
     "macos",
     "linux",
@@ -388,24 +388,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Discrimen-0.1.3-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Discrimen-0.1.3-beta-macOS.pkg",
-     "bytes": 18241340,
-     "sha256": "c9dd2e8486f39e6e54c10471c22479116d5530cab7c1684b90bce9c44357c868"
+     "file": "Discrimen-0.1.4-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Discrimen-0.1.4-beta-macOS.pkg",
+     "bytes": 18438529,
+     "sha256": "e70e0d9e42ccafaa91d67620f54ab9182cd03aa3d4048697fd89007b658e03ce"
     },
     {
      "system": "linux",
-     "file": "Discrimen-0.1.3-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Discrimen-0.1.3-beta-linux-x86_64.tar.gz",
-     "bytes": 8097939,
-     "sha256": "aa9767c4f0c75c0649ccfc687d425759b434744d192eb29eb1577dd6f31569d5"
+     "file": "Discrimen-0.1.4-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Discrimen-0.1.4-beta-linux-x86_64.tar.gz",
+     "bytes": 8179276,
+     "sha256": "7901279520207f13015a873631fea4b5f587b8ff09dac2c981d800e8709a7ec2"
     },
     {
      "system": "windows",
-     "file": "Discrimen-0.1.3-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Discrimen-0.1.3-beta-windows-x86_64.msi",
-     "bytes": 8535040,
-     "sha256": "c35e8de47e9b82533454c8591204b7a432f4fdbe9372243ec5f47677678d4c27"
+     "file": "Discrimen-0.1.4-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Discrimen-0.1.4-beta-windows-x86_64.msi",
+     "bytes": 8637952,
+     "sha256": "40a0ea65fe61adfeb83aa4e5bfdd98fe4f58ee7dd57c6dd23c31308fb17050ad"
     }
    ]
   },
