@@ -443,7 +443,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.5-beta",
+   "version": "0.1.6-beta",
    "systems": [
     "macos",
     "linux",
@@ -460,24 +460,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Exemplar-0.1.5-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Exemplar-0.1.5-beta-macOS.pkg",
-     "bytes": 17678277,
-     "sha256": "816bcd601ce030362b537025e3c1f72e3e68eed06388f329dc63ab44a4e620f8"
+     "file": "Exemplar-0.1.6-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Exemplar-0.1.6-beta-macOS.pkg",
+     "bytes": 17884146,
+     "sha256": "1ca83b4e861d2eb6877cc7edc56495920ca6112c03d27b327d1606ba739c7e57"
     },
     {
      "system": "linux",
-     "file": "Exemplar-0.1.5-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Exemplar-0.1.5-beta-linux-x86_64.tar.gz",
-     "bytes": 7830792,
-     "sha256": "dd18e64bbf9a39f2bc2af26d07194d596d7fa011c626e5299d79fbcb3678e7e0"
+     "file": "Exemplar-0.1.6-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Exemplar-0.1.6-beta-linux-x86_64.tar.gz",
+     "bytes": 7919742,
+     "sha256": "44c661db5dcb51771d9413babc9042ef0c8d822ab299ac1547b79a083264db9a"
     },
     {
      "system": "windows",
-     "file": "Exemplar-0.1.5-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Exemplar-0.1.5-beta-windows-x86_64.msi",
-     "bytes": 8147968,
-     "sha256": "cfd14e5b5324c5634675c133414740e583785dd8e05451ddf993d8cb77f8c6d5"
+     "file": "Exemplar-0.1.6-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Exemplar-0.1.6-beta-windows-x86_64.msi",
+     "bytes": 8271872,
+     "sha256": "d9db3e844f6ad92040c15e34ebdea682324938723c80513a569bfb8be46e4152"
     }
    ]
   },
@@ -1314,7 +1314,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.1-beta",
+   "version": "0.1.2-beta",
    "systems": [
     "macos",
     "linux",
@@ -1331,24 +1331,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Modus-0.1.1-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Modus-0.1.1-beta-macOS.pkg",
-     "bytes": 17174429,
-     "sha256": "8083013d4d1a7941a42d769ec3d0105a55ebd91e5bed63bf6634f82a470fb6bf"
+     "file": "Modus-0.1.2-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Modus-0.1.2-beta-macOS.pkg",
+     "bytes": 17377623,
+     "sha256": "1179c94a857faa4f3bc58dd812dc8875697c1871319b1a7aa230cfb986d8d66e"
     },
     {
      "system": "linux",
-     "file": "Modus-0.1.1-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Modus-0.1.1-beta-linux-x86_64.tar.gz",
-     "bytes": 7616610,
-     "sha256": "5ebf9a3e4b3e04759f0706434ac50b63b6c338db229d8c4cb98e1775e52ce345"
+     "file": "Modus-0.1.2-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Modus-0.1.2-beta-linux-x86_64.tar.gz",
+     "bytes": 7703786,
+     "sha256": "1387ec4c10fdf5db8e43f2038078c89484d269d29ac7affc279bc49218626bc2"
     },
     {
      "system": "windows",
-     "file": "Modus-0.1.1-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Modus-0.1.1-beta-windows-x86_64.msi",
-     "bytes": 7954944,
-     "sha256": "668ce4c7d6b4501c32b5df577928611866050a9b4a33bcb4f066a9b037a2bc94"
+     "file": "Modus-0.1.2-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Modus-0.1.2-beta-windows-x86_64.msi",
+     "bytes": 8071168,
+     "sha256": "4853a6b2d0ae649c6336b6ce55f12557f7be7ccc697b4664a0cfb64aeb5e7a87"
     }
    ]
   },
@@ -1621,7 +1621,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.2-beta",
+   "version": "0.1.3-beta",
    "systems": [
     "macos",
     "linux",
@@ -1638,24 +1638,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Persona-0.1.2-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Persona-0.1.2-beta-macOS.pkg",
-     "bytes": 17787295,
-     "sha256": "ea8ba9bbcccef5aaa11548838b856a5a5cbf81dbb06951fa3a53611c85fb36cb"
+     "file": "Persona-0.1.3-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Persona-0.1.3-beta-macOS.pkg",
+     "bytes": 17988701,
+     "sha256": "bdee6842c38ff22e722981ee1a15f485514238bb1028b91ccb457ad49a5713af"
     },
     {
      "system": "linux",
-     "file": "Persona-0.1.2-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Persona-0.1.2-beta-linux-x86_64.tar.gz",
-     "bytes": 7875841,
-     "sha256": "b5035ef79773bf155cc6927ff7b9467b6b5ccaca871f5a89600750ad912f890c"
+     "file": "Persona-0.1.3-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Persona-0.1.3-beta-linux-x86_64.tar.gz",
+     "bytes": 7961394,
+     "sha256": "4cc2fae0826a5384712f79074abb89546ab5c52af2f0b4707f504023083e0e23"
     },
     {
      "system": "windows",
-     "file": "Persona-0.1.2-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Persona-0.1.2-beta-windows-x86_64.msi",
-     "bytes": 8224256,
-     "sha256": "253e73d45cf021406926f55424e9f6625266a0c1f2bbca01f928cf50bf900897"
+     "file": "Persona-0.1.3-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Persona-0.1.3-beta-windows-x86_64.msi",
+     "bytes": 8344064,
+     "sha256": "c090ba6656b145bcd44402ab3977784562154626b86a2f3846c855f98713dc0d"
     }
    ]
   },
@@ -1871,7 +1871,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.3-beta",
+   "version": "0.1.4-beta",
    "systems": [
     "macos",
     "linux",
@@ -1888,24 +1888,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Siparium-0.1.3-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Siparium-0.1.3-beta-macOS.pkg",
-     "bytes": 17399073,
-     "sha256": "b450ce4ac8a928f362a3f858d81ed8f0ad676cb2a5b5c0b6c06bb6b6612965d6"
+     "file": "Siparium-0.1.4-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Siparium-0.1.4-beta-macOS.pkg",
+     "bytes": 17601353,
+     "sha256": "ac35ce3954550709eedd17505707b562d250ac1067fdb62868e3796d797dd42c"
     },
     {
      "system": "linux",
-     "file": "Siparium-0.1.3-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Siparium-0.1.3-beta-linux-x86_64.tar.gz",
-     "bytes": 7695756,
-     "sha256": "99b66dee9472870524cbc9d3ea94b0950b4a2338b08ffd00be4486141c46dbac"
+     "file": "Siparium-0.1.4-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Siparium-0.1.4-beta-linux-x86_64.tar.gz",
+     "bytes": 7780599,
+     "sha256": "fec890cb0be48089022f70664eb630c26c8f44b1cc23b068300d0e6c2da85c92"
     },
     {
      "system": "windows",
-     "file": "Siparium-0.1.3-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Siparium-0.1.3-beta-windows-x86_64.msi",
-     "bytes": 8043008,
-     "sha256": "064ad675f12d6f7ad04fb79eca26e8863871f8b9512b00ebf3fb4b2741cd5198"
+     "file": "Siparium-0.1.4-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Siparium-0.1.4-beta-windows-x86_64.msi",
+     "bytes": 8159232,
+     "sha256": "22df8130e4c890712820eb8eb465a8d88f90337e2dc8f4af9ed4076301020ff2"
     }
    ]
   },
@@ -2100,7 +2100,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.1-beta",
+   "version": "0.1.2-beta",
    "systems": [
     "macos",
     "linux",
@@ -2117,24 +2117,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Tersus-0.1.1-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tersus-0.1.1-beta-macOS.pkg",
-     "bytes": 17463006,
-     "sha256": "6ae5229c7f37c8e4c40bca65793d56fd731d60a53c7dc0cd8a3e79fba386a170"
+     "file": "Tersus-0.1.2-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tersus-0.1.2-beta-macOS.pkg",
+     "bytes": 17667752,
+     "sha256": "94eb174ffec3b03c543579ca05ccf05b62dcf0f5a18ba88c04446e2fd440fc96"
     },
     {
      "system": "linux",
-     "file": "Tersus-0.1.1-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tersus-0.1.1-beta-linux-x86_64.tar.gz",
-     "bytes": 7737483,
-     "sha256": "859ecb73eb7f5712afa50a537b29f59b6ef3f115bbcf71a39903c385c82969a8"
+     "file": "Tersus-0.1.2-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tersus-0.1.2-beta-linux-x86_64.tar.gz",
+     "bytes": 7823429,
+     "sha256": "cce678c2ebd098c6cf651d970630315e6f1f87223e420ab40df266a3540b4e1e"
     },
     {
      "system": "windows",
-     "file": "Tersus-0.1.1-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tersus-0.1.1-beta-windows-x86_64.msi",
-     "bytes": 8069120,
-     "sha256": "fe4aa6ce76d0944bb80606858800422d0ea98b1320cd4c99dbfba2e67db838f0"
+     "file": "Tersus-0.1.2-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tersus-0.1.2-beta-windows-x86_64.msi",
+     "bytes": 8182784,
+     "sha256": "8b9c2adba8f2d9afb928ec0e131931cdc37598cd44f4ba23a97d8e966723e5ce"
     }
    ]
   },
