@@ -514,7 +514,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.4-beta",
+   "version": "0.1.5-beta",
    "systems": [
     "macos",
     "linux",
@@ -531,24 +531,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Fornax-0.1.4-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Fornax-0.1.4-beta-macOS.pkg",
-     "bytes": 17937195,
-     "sha256": "2fed979299ef71cf1a3e1c8e0ed519984beb99c91f27b5bdefbbc23ea9010690"
+     "file": "Fornax-0.1.5-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Fornax-0.1.5-beta-macOS.pkg",
+     "bytes": 18132870,
+     "sha256": "90ceba8242e078e4873609fc467db499ca0c1646e4e1c702ec3dd0c11b82f8ae"
     },
     {
      "system": "linux",
-     "file": "Fornax-0.1.4-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Fornax-0.1.4-beta-linux-x86_64.tar.gz",
-     "bytes": 7923129,
-     "sha256": "bf059bd399f1ab1c236f300e2755393d83d2c1bf3fc15a3a1932a279c741abeb"
+     "file": "Fornax-0.1.5-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Fornax-0.1.5-beta-linux-x86_64.tar.gz",
+     "bytes": 8003157,
+     "sha256": "caa614bde9cc41fc8ed688bb2b89257da8ca3d9f84dba8322c1ea7b8f3eba7d1"
     },
     {
      "system": "windows",
-     "file": "Fornax-0.1.4-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Fornax-0.1.4-beta-windows-x86_64.msi",
-     "bytes": 8285696,
-     "sha256": "15e78362569c09ac26af3efc522aa3fd26e428df29dd15b7065c5d28ea981c03"
+     "file": "Fornax-0.1.5-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Fornax-0.1.5-beta-windows-x86_64.msi",
+     "bytes": 8381440,
+     "sha256": "2ffb74d9149161bc35ae93a68b59603138277bad0198ef8e15e6a7963d4df7c6"
     }
    ]
   },
@@ -1364,7 +1364,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.4-beta",
+   "version": "0.1.5-beta",
    "systems": [
     "macos",
     "linux",
@@ -1381,24 +1381,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Multitudo-0.1.4-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Multitudo-0.1.4-beta-macOS.pkg",
-     "bytes": 17982274,
-     "sha256": "d1a18db611a76964389a6b8432940a7268deb1a018c49108983e8bbb1cd5c4cc"
+     "file": "Multitudo-0.1.5-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Multitudo-0.1.5-beta-macOS.pkg",
+     "bytes": 18178342,
+     "sha256": "d04d8d01cc2199fea16227407b802642ae6303f78aaac4cdf17071ecb08d693f"
     },
     {
      "system": "linux",
-     "file": "Multitudo-0.1.4-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Multitudo-0.1.4-beta-linux-x86_64.tar.gz",
-     "bytes": 7974124,
-     "sha256": "6be9cf68bf3059402c223d1192975699aeb6fffb3f746ff0afd675db59d67b8c"
+     "file": "Multitudo-0.1.5-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Multitudo-0.1.5-beta-linux-x86_64.tar.gz",
+     "bytes": 8052942,
+     "sha256": "2dc3e8ff5389e211eac9c1769cd4f20ca7246d4d383ddcd2a100226fb0fce74e"
     },
     {
      "system": "windows",
-     "file": "Multitudo-0.1.4-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Multitudo-0.1.4-beta-windows-x86_64.msi",
-     "bytes": 8310784,
-     "sha256": "fd301455586f006fb6558c47432b339c5079d4de245cc523555d303d064f8cbe"
+     "file": "Multitudo-0.1.5-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Multitudo-0.1.5-beta-windows-x86_64.msi",
+     "bytes": 8418304,
+     "sha256": "d9c9ee71b83527bf91aca8f31030d93f73bd650495a47690e650033ff49ac3c3"
     }
    ]
   },
@@ -1721,7 +1721,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.3-beta",
+   "version": "0.1.4-beta",
    "systems": [
     "macos",
     "linux",
@@ -1738,24 +1738,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Rigor-0.1.3-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Rigor-0.1.3-beta-macOS.pkg",
-     "bytes": 17495073,
-     "sha256": "36334e0e44a32989578c87806ea1956e747856b0d24247e0656a6555a714b53e"
+     "file": "Rigor-0.1.4-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Rigor-0.1.4-beta-macOS.pkg",
+     "bytes": 17693544,
+     "sha256": "05b3d97fa598ec2d1926c4906570ecae51412bac455a4fda801c742c83136076"
     },
     {
      "system": "linux",
-     "file": "Rigor-0.1.3-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Rigor-0.1.3-beta-linux-x86_64.tar.gz",
-     "bytes": 7744013,
-     "sha256": "e8e23edebb6fbe9d59e7145ed7e8f18b465634d73623dd0e9d032739abd2648d"
+     "file": "Rigor-0.1.4-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Rigor-0.1.4-beta-linux-x86_64.tar.gz",
+     "bytes": 7823790,
+     "sha256": "8146f848a4e7a62039e0358a4534af2704deea88b15b92f729c046257c3b4315"
     },
     {
      "system": "windows",
-     "file": "Rigor-0.1.3-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Rigor-0.1.3-beta-windows-x86_64.msi",
-     "bytes": 8062976,
-     "sha256": "3248250580936d2c0f12b6fc03fea2d1f5c360dbea1ae18d2b70851b6bfc0441"
+     "file": "Rigor-0.1.4-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Rigor-0.1.4-beta-windows-x86_64.msi",
+     "bytes": 8172032,
+     "sha256": "19b0c31c212770b9ac80b88e5d1e650e29ca06751aabfdd92ffc44654e601741"
     }
    ]
   },
@@ -1971,7 +1971,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.3-beta",
+   "version": "0.1.4-beta",
    "systems": [
     "macos",
     "linux",
@@ -1988,24 +1988,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Sonda-0.1.3-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sonda-0.1.3-beta-macOS.pkg",
-     "bytes": 100295846,
-     "sha256": "a8c8b06c14e55381b508b61bb14df9fd8a0fa5bd1033ff85c44c409ca0e76660"
+     "file": "Sonda-0.1.4-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sonda-0.1.4-beta-macOS.pkg",
+     "bytes": 100437601,
+     "sha256": "b9018157126c3f7257726bafbc5ec3d2efd9d817021d24f156d15d0df6cf4c71"
     },
     {
      "system": "linux",
-     "file": "Sonda-0.1.3-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sonda-0.1.3-beta-linux-x86_64.tar.gz",
-     "bytes": 86621204,
-     "sha256": "7eb06a0755c68d49733442c6f3c61072af1edbb356f558eb99e25c71448c4384"
+     "file": "Sonda-0.1.4-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sonda-0.1.4-beta-linux-x86_64.tar.gz",
+     "bytes": 86678311,
+     "sha256": "d1d63ced20b8e2eef54fd6285a16cbe8f16106837742b612162e9efbea3ac969"
     },
     {
      "system": "windows",
-     "file": "Sonda-0.1.3-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sonda-0.1.3-beta-windows-x86_64.msi",
-     "bytes": 88237056,
-     "sha256": "5769d4454c9621aa7b3688625fe50f3e5170d2b7de3527d01f6582fde0f10755"
+     "file": "Sonda-0.1.4-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sonda-0.1.4-beta-windows-x86_64.msi",
+     "bytes": 88278528,
+     "sha256": "d8eb0807c99b6940500b643dd0cdf667236a68a94d5a8e4c7b8de8f8ef50ec37"
     }
    ]
   },
