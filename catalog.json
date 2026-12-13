@@ -494,13 +494,24 @@
     "apps"
    ],
    "author": "Francesco Gauna Rizzo",
-   "status": "coming soon",
-   "version": null,
-   "systems": [],
+   "status": "beta",
+   "version": "0.1.0-beta",
+   "systems": [
+    "macos"
+   ],
    "formats": [],
    "licence": "GPL-3.0",
-   "install_with": null,
-   "downloads": []
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "FaustGraph-0.1.0-beta-macOS-app.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.0-beta-macOS-app.pkg",
+     "bytes": 84312217,
+     "sha256": "74c02ddb9ae914bf2e9ede32d25d54141ece3fa64bbbdef64bb0e20762e9af18"
+    }
+   ],
+   "source_code": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.0-beta-source.tar.gz"
   },
   {
    "id": "juce-gaunafucina",
