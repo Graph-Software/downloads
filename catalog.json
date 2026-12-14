@@ -188,7 +188,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.4-beta",
+   "version": "0.1.5-beta",
    "systems": [
     "macos",
     "linux",
@@ -205,24 +205,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Clinamen-0.1.4-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Clinamen-0.1.4-beta-macOS.pkg",
-     "bytes": 18331574,
-     "sha256": "ebcef279ad360945c8c1570193ff418f83f0ee1e5d4641465f9ce31865fc685f"
+     "file": "Clinamen-0.1.5-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Clinamen-0.1.5-beta-macOS.pkg",
+     "bytes": 18515980,
+     "sha256": "f00ac35828faac1406a61e154cad49559cc8ac9180cda0c4f11f61e943a30b15"
     },
     {
      "system": "linux",
-     "file": "Clinamen-0.1.4-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Clinamen-0.1.4-beta-linux-x86_64.tar.gz",
-     "bytes": 8154872,
-     "sha256": "059cc35e7e54be623248e3caed802b425c8b82d64735d4574815eec08ec96663"
+     "file": "Clinamen-0.1.5-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Clinamen-0.1.5-beta-linux-x86_64.tar.gz",
+     "bytes": 8206725,
+     "sha256": "76d97abb8fb65502dfb25dafd178346f43ba13afa263b4b56b2794b46d127612"
     },
     {
      "system": "windows",
-     "file": "Clinamen-0.1.4-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Clinamen-0.1.4-beta-windows-x86_64.msi",
-     "bytes": 8598528,
-     "sha256": "d3565c3715553bc22c82b20c5f8ff8a81c2b5166366bfe056c4a975315d5e2dd"
+     "file": "Clinamen-0.1.5-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Clinamen-0.1.5-beta-windows-x86_64.msi",
+     "bytes": 8642048,
+     "sha256": "d1913809a744dd7e92c79ee70e78c90e56cc5e67e250e24728579a8f419666fb"
     }
    ]
   },
@@ -238,7 +238,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "test version",
-   "version": "0.1.12",
+   "version": "0.1.13",
    "systems": [
     "macos",
     "linux",
@@ -250,22 +250,22 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "ControlGraph-0.1.12-arm64.dmg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.12-arm64.dmg",
+     "file": "ControlGraph-0.1.13-arm64.dmg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.13-arm64.dmg",
      "for": "macOS 11 or later, Apple silicon",
      "for_it": "macOS 11 o più nuovo, Apple silicon"
     },
     {
      "system": "macos",
-     "file": "ControlGraph-0.1.12-universal.dmg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.12-universal.dmg",
+     "file": "ControlGraph-0.1.13-universal.dmg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.13-universal.dmg",
      "for": "macOS 11 or later, Apple silicon or Intel",
      "for_it": "macOS 11 o più nuovo, Apple silicon o Intel"
     },
     {
      "system": "macos",
-     "file": "ControlGraph-0.1.12-legacy.dmg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.12-legacy.dmg",
+     "file": "ControlGraph-0.1.13-legacy.dmg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.13-legacy.dmg",
      "for": "macOS 10.13 or later, Intel",
      "for_it": "macOS 10.13 o più nuovo, Intel"
     },
@@ -285,8 +285,8 @@
     },
     {
      "system": "windows",
-     "file": "ControlGraph-0.1.12-x64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.12-x64.msi",
+     "file": "ControlGraph-0.1.13-x64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.13-x64.msi",
      "for": "Windows 10 or 11, x64",
      "for_it": "Windows 10 o 11, x64"
     },
@@ -497,7 +497,9 @@
    "status": "beta",
    "version": "0.1.0-beta",
    "systems": [
-    "macos"
+    "macos",
+    "linux",
+    "windows"
    ],
    "formats": [],
    "licence": "GPL-3.0",
@@ -509,6 +511,27 @@
      "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.0-beta-macOS-app.pkg",
      "bytes": 84312217,
      "sha256": "74c02ddb9ae914bf2e9ede32d25d54141ece3fa64bbbdef64bb0e20762e9af18"
+    },
+    {
+     "system": "linux",
+     "file": "FaustGraph-0.1.0-beta-aarch64.AppImage",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.0-beta-aarch64.AppImage",
+     "bytes": 14998024,
+     "sha256": "55acaef6f98fe8d457d408f73ce44fb7ce7b3d3fa04fd07d555d538e63712725"
+    },
+    {
+     "system": "linux",
+     "file": "FaustGraph-0.1.0-beta-x86_64.AppImage",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.0-beta-x86_64.AppImage",
+     "bytes": 23661048,
+     "sha256": "152bc5fc81311ae3ba05fa9eefcc7ee62dd45ec2514ad7fdd930958e7bd9bf43"
+    },
+    {
+     "system": "windows",
+     "file": "FaustGraph-0.1.0-beta-windows-x64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.0-beta-windows-x64.msi",
+     "bytes": 20942848,
+     "sha256": "225d141eb265071149e2a0243d3cc6d0f1d2b0cc5cb49537e06f0a65fe44adde"
     }
    ],
    "source_code": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.0-beta-source.tar.gz"
@@ -1732,7 +1755,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.4-beta",
+   "version": "0.1.5-beta",
    "systems": [
     "macos",
     "linux",
@@ -1749,24 +1772,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Rigor-0.1.4-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Rigor-0.1.4-beta-macOS.pkg",
-     "bytes": 17693544,
-     "sha256": "05b3d97fa598ec2d1926c4906570ecae51412bac455a4fda801c742c83136076"
+     "file": "Rigor-0.1.5-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Rigor-0.1.5-beta-macOS.pkg",
+     "bytes": 17859672,
+     "sha256": "fd8fd7a265086f8709c1535546c57e56b9a03a780be21e8242de804732e78872"
     },
     {
      "system": "linux",
-     "file": "Rigor-0.1.4-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Rigor-0.1.4-beta-linux-x86_64.tar.gz",
-     "bytes": 7823790,
-     "sha256": "8146f848a4e7a62039e0358a4534af2704deea88b15b92f729c046257c3b4315"
+     "file": "Rigor-0.1.5-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Rigor-0.1.5-beta-linux-x86_64.tar.gz",
+     "bytes": 7865416,
+     "sha256": "8280a31df9099376d5cf50a6d3c3aa79caabb84905243a2390ba58babf6ae325"
     },
     {
      "system": "windows",
-     "file": "Rigor-0.1.4-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Rigor-0.1.4-beta-windows-x86_64.msi",
-     "bytes": 8172032,
-     "sha256": "19b0c31c212770b9ac80b88e5d1e650e29ca06751aabfdd92ffc44654e601741"
+     "file": "Rigor-0.1.5-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Rigor-0.1.5-beta-windows-x86_64.msi",
+     "bytes": 8211968,
+     "sha256": "7c730993bbca3fa2010d800922bf1cdab9c38dc74021d4dfe180372114241748"
     }
    ]
   },
@@ -1982,7 +2005,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.4-beta",
+   "version": "0.1.5-beta",
    "systems": [
     "macos",
     "linux",
@@ -1999,24 +2022,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Sonda-0.1.4-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sonda-0.1.4-beta-macOS.pkg",
-     "bytes": 100437601,
-     "sha256": "b9018157126c3f7257726bafbc5ec3d2efd9d817021d24f156d15d0df6cf4c71"
+     "file": "Sonda-0.1.5-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sonda-0.1.5-beta-macOS.pkg",
+     "bytes": 100639876,
+     "sha256": "994a4c7c984c504221b2f322a0c2b9e4a24084e0cbc169c9a3176e3fba63e02d"
     },
     {
      "system": "linux",
-     "file": "Sonda-0.1.4-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sonda-0.1.4-beta-linux-x86_64.tar.gz",
-     "bytes": 86678311,
-     "sha256": "d1d63ced20b8e2eef54fd6285a16cbe8f16106837742b612162e9efbea3ac969"
+     "file": "Sonda-0.1.5-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sonda-0.1.5-beta-linux-x86_64.tar.gz",
+     "bytes": 86724165,
+     "sha256": "2f60096b3993ddad8ab72d794b4e39020a469e87181ff8dba6eb63125127bdd3"
     },
     {
      "system": "windows",
-     "file": "Sonda-0.1.4-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sonda-0.1.4-beta-windows-x86_64.msi",
-     "bytes": 88278528,
-     "sha256": "d8eb0807c99b6940500b643dd0cdf667236a68a94d5a8e4c7b8de8f8ef50ec37"
+     "file": "Sonda-0.1.5-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sonda-0.1.5-beta-windows-x86_64.msi",
+     "bytes": 88324608,
+     "sha256": "a42f8366a78d29e21579ad060bad8b62e86a6c4e1ff6a8c565a47cdfbe1d439a"
     }
    ]
   },
