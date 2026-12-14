@@ -238,7 +238,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "test version",
-   "version": "0.1.13",
+   "version": "0.1.14",
    "systems": [
     "macos",
     "linux",
@@ -250,22 +250,22 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "ControlGraph-0.1.13-arm64.dmg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.13-arm64.dmg",
+     "file": "ControlGraph-0.1.14-arm64.dmg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.14-arm64.dmg",
      "for": "macOS 11 or later, Apple silicon",
      "for_it": "macOS 11 o più nuovo, Apple silicon"
     },
     {
      "system": "macos",
-     "file": "ControlGraph-0.1.13-universal.dmg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.13-universal.dmg",
+     "file": "ControlGraph-0.1.14-universal.dmg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.14-universal.dmg",
      "for": "macOS 11 or later, Apple silicon or Intel",
      "for_it": "macOS 11 o più nuovo, Apple silicon o Intel"
     },
     {
      "system": "macos",
-     "file": "ControlGraph-0.1.13-legacy.dmg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.13-legacy.dmg",
+     "file": "ControlGraph-0.1.14-legacy.dmg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.14-legacy.dmg",
      "for": "macOS 10.13 or later, Intel",
      "for_it": "macOS 10.13 o più nuovo, Intel"
     },
@@ -285,8 +285,8 @@
     },
     {
      "system": "windows",
-     "file": "ControlGraph-0.1.13-x64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.13-x64.msi",
+     "file": "ControlGraph-0.1.14-x64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.14-x64.msi",
      "for": "Windows 10 or 11, x64",
      "for_it": "Windows 10 o 11, x64"
     },
@@ -482,6 +482,28 @@
    ]
   },
   {
+   "id": "faust",
+   "name": "Faust",
+   "kind": "Functional language for sound",
+   "description": "Faust as GRAME releases it: the compiler, its libraries and tools, for the command line",
+   "section": "languages",
+   "leaf": "languages",
+   "group": null,
+   "family": null,
+   "also_in": [],
+   "author": "GRAME",
+   "status": "test version",
+   "version": "2.88.0",
+   "systems": [
+    "macos"
+   ],
+   "formats": [],
+   "licence": "",
+   "install_with": "ControlGraph",
+   "downloads": [],
+   "shown_under": "faustgraph"
+  },
+  {
    "id": "faustgraph",
    "name": "FaustGraph",
    "kind": "Faust programming environment",
@@ -534,6 +556,11 @@
      "sha256": "225d141eb265071149e2a0243d3cc6d0f1d2b0cc5cb49537e06f0a65fe44adde"
     }
    ],
+   "original": {
+    "name": "Faust",
+    "author": "GRAME",
+    "url": "https://faust.grame.fr"
+   },
    "source_code": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.0-beta-source.tar.gz"
   },
   {

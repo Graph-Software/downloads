@@ -17,6 +17,7 @@ body:
         - "Discrimen"
         - "Dual Stage ADSR"
         - "Exemplar"
+        - "Faust"
         - "FaustGraph"
         - "Fornax"
         - "Gauna Additive"
