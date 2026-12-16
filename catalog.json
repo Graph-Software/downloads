@@ -1569,7 +1569,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "test version",
-   "version": "0.2.0",
+   "version": "0.2.1",
    "systems": [
     "macos",
     "linux",
@@ -1581,27 +1581,27 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "NoteGraph-0.2.0-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.2.0-macOS.pkg",
-     "bytes": 229043375,
-     "sha256": "90947e0ad3eb0ea44fabe3cf5e809d1ac10e8ee2f3e84648a03b76c07b006473"
+     "file": "NoteGraph-0.2.1-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.2.1-macOS.pkg",
+     "bytes": 229041449,
+     "sha256": "8394846fbcc3f1a930dbb0c4c73c8ffaa378e8a4b50e37733f8ba2444d8817d9"
     },
     {
      "system": "linux",
-     "file": "NoteGraph-0.2.0-x86_64.AppImage",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.2.0-x86_64.AppImage",
+     "file": "NoteGraph-0.2.1-x86_64.AppImage",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.2.1-x86_64.AppImage",
      "bytes": 162945528,
-     "sha256": "08fb9b361160af7eb7e6b3ee38d5634a20d48316003373c779b919987aca93a1"
+     "sha256": "583b08a4b09e00e1dfb7c92a12583eb1345eb6522d76cf36350adb268d39232f"
     },
     {
      "system": "windows",
-     "file": "NoteGraph-0.2.0-windows-x64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.2.0-windows-x64.msi",
-     "bytes": 55648256,
-     "sha256": "1feb66b0a5ccda186bcb4d8def2bd0653adb227147ff85bc31acb0900b4fbc5d"
+     "file": "NoteGraph-0.2.1-windows-x64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.2.1-windows-x64.msi",
+     "bytes": 153964032,
+     "sha256": "e68ef0914b24e4ccd1be91e4cc049a5c967423d5de133415e99cf1d35ddfa2f2"
     }
    ],
-   "source_code": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.2.0-source.tar.gz"
+   "source_code": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.2.1-source.tar.gz"
   },
   {
    "id": "pdgraph",
