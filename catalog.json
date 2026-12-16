@@ -1569,7 +1569,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "test version",
-   "version": "0.2.1",
+   "version": "0.2.2",
    "systems": [
     "macos",
     "linux",
@@ -1581,27 +1581,34 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "NoteGraph-0.2.1-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.2.1-macOS.pkg",
-     "bytes": 229041449,
-     "sha256": "8394846fbcc3f1a930dbb0c4c73c8ffaa378e8a4b50e37733f8ba2444d8817d9"
+     "file": "NoteGraph-0.2.2-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.2.2-macOS.pkg",
+     "bytes": 229067286,
+     "sha256": "a2995ca7b00c34ad8291d74b6b5cd91a847232b702f0f2eb17e85384b4818589"
     },
     {
      "system": "linux",
-     "file": "NoteGraph-0.2.1-x86_64.AppImage",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.2.1-x86_64.AppImage",
-     "bytes": 162945528,
-     "sha256": "583b08a4b09e00e1dfb7c92a12583eb1345eb6522d76cf36350adb268d39232f"
+     "file": "NoteGraph-0.2.2-x86_64.AppImage",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.2.2-x86_64.AppImage",
+     "bytes": 162953720,
+     "sha256": "43f590a0f0a0edc1208b429ab19b7d7985363733d0e84e326603cc337fbe32d8"
     },
     {
      "system": "windows",
-     "file": "NoteGraph-0.2.1-windows-x64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.2.1-windows-x64.msi",
-     "bytes": 153964032,
-     "sha256": "e68ef0914b24e4ccd1be91e4cc049a5c967423d5de133415e99cf1d35ddfa2f2"
+     "file": "NoteGraph-0.2.2-windows-x64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.2.2-windows-x64.msi",
+     "bytes": 153975808,
+     "sha256": "de373fd365a968b736c39f211800f69b3df7a108caa3477c0f17699719e9f991"
+    },
+    {
+     "system": "windows",
+     "file": "NoteGraph-0.2.2-windows-x64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.2.2-windows-x64.msi",
+     "bytes": 153975808,
+     "sha256": "de373fd365a968b736c39f211800f69b3df7a108caa3477c0f17699719e9f991"
     }
    ],
-   "source_code": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.2.1-source.tar.gz"
+   "source_code": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.2.2-source.tar.gz"
   },
   {
    "id": "pdgraph",
