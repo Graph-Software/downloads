@@ -314,7 +314,7 @@
    ],
    "author": "Francesco Gauna Rizzo",
    "status": "test version",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "systems": [
     "macos"
    ],
@@ -324,10 +324,10 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "CSGraph-0.1.0-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/CSGraph-0.1.0-macOS.pkg",
-     "bytes": 236961218,
-     "sha256": "1c920a6681f7f2a3852ee3f0bb9783aa3aa4a01917eeecb39b5334b75cac09ef"
+     "file": "CSGraph-0.1.1-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/CSGraph-0.1.1-macOS.pkg",
+     "bytes": 245127544,
+     "sha256": "4c6ee25e55e4f864d259ba1157c0ef5232a50511921631695d0a3bd28f8b7429"
     }
    ],
    "original": {
@@ -335,7 +335,7 @@
     "author": "The Csound Developers",
     "url": "https://github.com/csound/csound/releases/tag/7.0.0"
    },
-   "source_code": "https://github.com/Graph-Software/downloads/releases/download/languages/CSGraph-0.1.0-source.tar.gz"
+   "source_code": "https://github.com/Graph-Software/downloads/releases/download/languages/CSGraph-0.1.1-source.tar.gz"
   },
   {
    "id": "csound",
@@ -1596,7 +1596,7 @@
    ],
    "author": "Francesco Gauna Rizzo",
    "status": "test version",
-   "version": "0.1.5",
+   "version": "0.1.6",
    "systems": [
     "macos"
    ],
@@ -1606,17 +1606,17 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "PDGraph-0.1.5-macOS-app.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.5-macOS-app.pkg",
-     "bytes": 18696528,
-     "sha256": "38180a359cd1aaaddfc3f4c9393d464f5f34cc06ac0c81ef2b9c0ab0da221ef4"
+     "file": "PDGraph-0.1.6-macOS-app.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.6-macOS-app.pkg",
+     "bytes": 19197286,
+     "sha256": "59f4a2de7b57c4b3982f921c2558ccdbbdcc0087f2df6f4b80a8d9597799e234"
     },
     {
      "system": "macos",
-     "file": "PDGraph-0.1.5-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.5-macOS.pkg",
-     "bytes": 106061084,
-     "sha256": "fa95df6f87a876335d9a0b974679882bdd035b8655f52949c0191603ad9820f6"
+     "file": "PDGraph-0.1.6-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.6-macOS.pkg",
+     "bytes": 109019369,
+     "sha256": "ce13ebd009fad00cabbbb8e41c18a68c21cf0281ca3df948e8addf08d5b61457"
     }
    ],
    "original": {
@@ -1624,7 +1624,7 @@
     "author": "Miller Puckette and others",
     "url": "https://msp.ucsd.edu/software.html"
    },
-   "source_code": "https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.5-source.tar.gz"
+   "source_code": "https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.6-source.tar.gz"
   },
   {
    "id": "juce-gaunapendolo",
