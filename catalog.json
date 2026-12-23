@@ -1541,7 +1541,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "test version",
-   "version": "0.3.1",
+   "version": "0.3.2",
    "systems": [
     "macos",
     "linux",
@@ -1553,34 +1553,34 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "NoteGraph-0.3.1-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.3.1-macOS.pkg",
-     "bytes": 229571651,
-     "sha256": "a2883de328d6b89fdfc1c703399efceec7e1fa392718371148ac61d3c6fc0b09"
+     "file": "NoteGraph-0.3.2-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.3.2-macOS.pkg",
+     "bytes": 229571659,
+     "sha256": "45fd075d49153a18e8fd4660f6557b171b0ebf833d230e012e24e4cdadeb81d7"
     },
     {
      "system": "linux",
-     "file": "NoteGraph-0.3.1-x86_64.AppImage",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.3.1-x86_64.AppImage",
+     "file": "NoteGraph-0.3.2-x86_64.AppImage",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.3.2-x86_64.AppImage",
      "bytes": 164366840,
-     "sha256": "1f9585cfffe433347b79ae7d070fe6608551e77e4698d705bd9a0f6d5f00b934"
+     "sha256": "a0d1b6f730090c0f5fec8b5f73897f2fe4c551b8313817f65d7c2b6ca16c4995"
     },
     {
      "system": "windows",
-     "file": "NoteGraph-0.3.1-windows-arm64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.3.1-windows-arm64.msi",
-     "bytes": 154065408,
-     "sha256": "fa3bd0eaa7bf70315fc0290d6b2e2fe589ba89d746d4bae54a6463aecf79efad"
+     "file": "NoteGraph-0.3.2-windows-arm64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.3.2-windows-arm64.msi",
+     "bytes": 154065920,
+     "sha256": "fa51a6a035219a24d6681f82fcc44e890895d603112bbc54a5f1691e89927deb"
     },
     {
      "system": "windows",
-     "file": "NoteGraph-0.3.1-windows-x64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.3.1-windows-x64.msi",
-     "bytes": 154640384,
-     "sha256": "16064881e5f42d728d872ff76b71436b3d5f8e7cfa6479b39b582052bf3b10cd"
+     "file": "NoteGraph-0.3.2-windows-x64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.3.2-windows-x64.msi",
+     "bytes": 154639872,
+     "sha256": "29a8281df4439a9a50bcdf6ff402ca8aa0979b6aa024e1a5ecfa2f659dbdd93e"
     }
    ],
-   "source_code": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.3.1-source.tar.gz"
+   "source_code": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.3.2-source.tar.gz"
   },
   {
    "id": "pdgraph",
