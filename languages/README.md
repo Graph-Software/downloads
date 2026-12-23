@@ -15,14 +15,14 @@ Our environments for sound programming languages, with the original inside, unch
 
 | Name | What it is | Systems | Version | Download |
 |---|---|---|---|---|
-| **CSGraph** | Our environment for Csound: editor, modules with their controls, presets, MIDI learn, probes. Csound inside, unchanged<br><sub>Original: [Csound](https://github.com/csound/csound/releases/tag/7.0.0)</sub> | macOS | 0.1.1 | [macOS](https://github.com/Graph-Software/downloads/releases/download/languages/CSGraph-0.1.1-macOS.pkg) |
+| **CSGraph** | Our environment for Csound: editor, modules with their controls, presets, MIDI learn, probes. Csound inside, unchanged<br><sub>Original: [Csound](https://github.com/csound/csound/releases/tag/7.0.0)</sub> | macOS | 0.1.2 | [macOS](https://github.com/Graph-Software/downloads/releases/download/languages/CSGraph-0.1.2-macOS.pkg) |
 | **FaustGraph** | Our environment for Faust: editor, controls, diagram, scope, and export to VST3, AU, CLAP, LV2 and VCV Rack plugins. Faust inside, unchanged<br><sub>Original: [Faust](https://faust.grame.fr)</sub> | macOS, Linux, Windows | 0.1.0-beta | [macOS](https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.0-beta-macOS-app.pkg) · [Linux](https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.0-beta-aarch64.AppImage) · [Linux](https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.0-beta-x86_64.AppImage) · [Windows](https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.0-beta-windows-x64.msi) |
-| **PDGraph** | Pure Data inside your DAW: PDGraph is the instrument, PDGraph FX the effect, in VST3, AU and CLAP. Pd inside, unchanged<br><sub>Original: [Pure Data](https://msp.ucsd.edu/software.html)</sub> | macOS | 0.1.6 | [macOS](https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.6-macOS-app.pkg) · [macOS](https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.6-macOS.pkg) |
+| **PDGraph** | Pure Data inside your DAW: PDGraph is the instrument, PDGraph FX the effect, in VST3, AU and CLAP. Pd inside, unchanged<br><sub>Original: [Pure Data](https://msp.ucsd.edu/software.html)</sub> | macOS | 0.1.7 | [macOS](https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.7-macOS-app.pkg) · [macOS](https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.7-macOS.pkg) |
 
 ## Licences
 
 - **GPL-3.0**: CSGraph, FaustGraph, PDGraph
-- Source code: [CSGraph](https://github.com/Graph-Software/downloads/releases/download/languages/CSGraph-0.1.1-source.tar.gz) · [FaustGraph](https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.0-beta-source.tar.gz) · [PDGraph](https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.6-source.tar.gz)
+- Source code: [CSGraph](https://github.com/Graph-Software/downloads/releases/download/languages/CSGraph-0.1.2-source.tar.gz) · [FaustGraph](https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.0-beta-source.tar.gz) · [PDGraph](https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.7-source.tar.gz)
 
 
 ---
