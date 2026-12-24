@@ -2167,7 +2167,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.4-beta",
+   "version": "0.1.5-beta",
    "systems": [
     "macos",
     "linux",
@@ -2184,24 +2184,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Tersus-0.1.4-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tersus-0.1.4-beta-macOS.pkg",
-     "bytes": 17903880,
-     "sha256": "955bb9cdda9b649a63a410f30adbd824aaa959e26484fdcdcfb83644840c3cba"
+     "file": "Tersus-0.1.5-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tersus-0.1.5-beta-macOS.pkg",
+     "bytes": 17957416,
+     "sha256": "424373ff9cf8ddc208369c8355a193184684a0278b3120af8ca1bd9882b5a637"
     },
     {
      "system": "linux",
-     "file": "Tersus-0.1.4-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tersus-0.1.4-beta-linux-x86_64.tar.gz",
-     "bytes": 7885085,
-     "sha256": "d0a59f9cc416ee221cfbf4e8214db9f7f0192a3b413926b6e0de4c5ca1938456"
+     "file": "Tersus-0.1.5-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tersus-0.1.5-beta-linux-x86_64.tar.gz",
+     "bytes": 7899138,
+     "sha256": "fba64c57c04a496dc09a6333f60fa586d22e0e7919d25be9233b80c169289536"
     },
     {
      "system": "windows",
-     "file": "Tersus-0.1.4-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tersus-0.1.4-beta-windows-x86_64.msi",
-     "bytes": 8259072,
-     "sha256": "8d06194dd8910f26d44ce1f87ea3d85281bd2631fc8d4a6ea39956a8901b663f"
+     "file": "Tersus-0.1.5-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tersus-0.1.5-beta-windows-x86_64.msi",
+     "bytes": 8270848,
+     "sha256": "b61b2d8667445c4bd7a1b8fdd3af5f65c54d002be7818d431f99e1320cb708c5"
     }
    ]
   },
