@@ -19,12 +19,12 @@ Scarica ControlGraph, aprilo, e installa da lì tutto il resto. Controlla la fir
 
 | Il tuo computer | Scarica |
 |---|---|
-| macOS 11 o più nuovo, Apple silicon | [ControlGraph-0.1.20-arm64.dmg](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.20-arm64.dmg) |
-| macOS 11 o più nuovo, Apple silicon o Intel | [ControlGraph-0.1.20-universal.dmg](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.20-universal.dmg) |
-| macOS 10.13 o più nuovo, Intel | [ControlGraph-0.1.20-legacy.dmg](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.20-legacy.dmg) |
+| macOS 11 o più nuovo, Apple silicon | [ControlGraph-0.1.21-arm64.dmg](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.21-arm64.dmg) |
+| macOS 11 o più nuovo, Apple silicon o Intel | [ControlGraph-0.1.21-universal.dmg](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.21-universal.dmg) |
+| macOS 10.13 o più nuovo, Intel | [ControlGraph-0.1.21-legacy.dmg](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.21-legacy.dmg) |
 | Linux, x86_64 (glibc 2.35 o più nuova, come Ubuntu 22.04) | [ControlGraph-x86_64.AppImage](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-x86_64.AppImage) |
 | Linux, arm64 (glibc 2.35 o più nuova, come Ubuntu 22.04) | [ControlGraph-arm64.AppImage](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-arm64.AppImage) |
-| Windows 8.1 o più nuovo, x64 | [ControlGraph-0.1.20-x64.msi](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.20-x64.msi) |
+| Windows 8.1 o più nuovo, x64 | [ControlGraph-0.1.21-x64.msi](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.21-x64.msi) |
 | Windows 11, ARM64 | [ControlGraph-0.1.11-arm64.msi](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.11-arm64.msi) |
 
 - **macOS**: l'app non è ancora firmata con un Developer ID di Apple, quindi la prima volta macOS la ferma. Apri Impostazioni di Sistema › Privacy e sicurezza, e fai clic su «Apri comunque».
