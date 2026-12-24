@@ -1596,7 +1596,7 @@
    ],
    "author": "Francesco Gauna Rizzo",
    "status": "test version",
-   "version": "0.1.7",
+   "version": "0.1.8",
    "systems": [
     "macos"
    ],
@@ -1606,17 +1606,17 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "PDGraph-0.1.7-macOS-app.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.7-macOS-app.pkg",
-     "bytes": 19293417,
-     "sha256": "e0105dcc2b6139bb95d309f792ae00b102283628ae1a81a573a34a758043d614"
+     "file": "PDGraph-0.1.8-macOS-app.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.8-macOS-app.pkg",
+     "bytes": 19319930,
+     "sha256": "f84c91d127591ddc6a576a00065f281d520fc0a85f9c18cdf047bd7420a6a292"
     },
     {
      "system": "macos",
-     "file": "PDGraph-0.1.7-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.7-macOS.pkg",
-     "bytes": 109597451,
-     "sha256": "7d47ad621194643735d2e43631f53dd61d2d2b73bba7f105acc2b9243f1a4247"
+     "file": "PDGraph-0.1.8-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.8-macOS.pkg",
+     "bytes": 109769362,
+     "sha256": "f97924e627de22a4c575e76f29a6e4808102be87f5529f24f66a71d68589ac97"
     }
    ],
    "original": {
@@ -1624,7 +1624,7 @@
     "author": "Miller Puckette and others",
     "url": "https://msp.ucsd.edu/software.html"
    },
-   "source_code": "https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.7-source.tar.gz"
+   "source_code": "https://github.com/Graph-Software/downloads/releases/download/languages/PDGraph-0.1.8-source.tar.gz"
   },
   {
    "id": "juce-gaunapendolo",
