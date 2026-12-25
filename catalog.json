@@ -111,7 +111,7 @@
    "id": "audiograph",
    "name": "AudioGraph",
    "kind": "Audio workstation",
-   "description": "The audio edition of MediaGraph: record, edit and mix audio and MIDI tracks, render them, and read the notes in a score. VST3, AU, CLAP and LV2 plug-ins, each in its own process",
+   "description": "The audio edition of MediaGraph: record, edit and mix audio and MIDI tracks, render them, and read the notes in a score. VST®3, AU, CLAP and LV2 plug-ins, each in its own process",
    "section": "apps",
    "leaf": "apps",
    "group": null,
@@ -238,7 +238,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "test version",
-   "version": "0.1.21",
+   "version": "0.1.22",
    "systems": [
     "macos",
     "linux",
@@ -250,22 +250,22 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "ControlGraph-0.1.21-arm64.dmg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.21-arm64.dmg",
+     "file": "ControlGraph-0.1.22-arm64.dmg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.22-arm64.dmg",
      "for": "macOS 11 or later, Apple silicon",
      "for_it": "macOS 11 o più nuovo, Apple silicon"
     },
     {
      "system": "macos",
-     "file": "ControlGraph-0.1.21-universal.dmg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.21-universal.dmg",
+     "file": "ControlGraph-0.1.22-universal.dmg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.22-universal.dmg",
      "for": "macOS 11 or later, Apple silicon or Intel",
      "for_it": "macOS 11 o più nuovo, Apple silicon o Intel"
     },
     {
      "system": "macos",
-     "file": "ControlGraph-0.1.21-legacy.dmg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.21-legacy.dmg",
+     "file": "ControlGraph-0.1.22-legacy.dmg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.22-legacy.dmg",
      "for": "macOS 10.13 or later, Intel",
      "for_it": "macOS 10.13 o più nuovo, Intel"
     },
@@ -314,7 +314,7 @@
    ],
    "author": "Francesco Gauna Rizzo",
    "status": "test version",
-   "version": "0.1.2",
+   "version": "0.1.3",
    "systems": [
     "macos"
    ],
@@ -324,10 +324,10 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "CSGraph-0.1.2-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/CSGraph-0.1.2-macOS.pkg",
-     "bytes": 245172071,
-     "sha256": "4d5779aee0de1506c78f03506e652335f90cbac958c83248f6bcd6bf30538a2d"
+     "file": "CSGraph-0.1.3-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/CSGraph-0.1.3-macOS.pkg",
+     "bytes": 247420350,
+     "sha256": "9afd3be946f328d3500e15918223c3f92c1cf75ba62b80afb5dbb1cf45107920"
     }
    ],
    "original": {
@@ -335,7 +335,7 @@
     "author": "The Csound Developers",
     "url": "https://github.com/csound/csound/releases/tag/7.0.0"
    },
-   "source_code": "https://github.com/Graph-Software/downloads/releases/download/languages/CSGraph-0.1.2-source.tar.gz"
+   "source_code": "https://github.com/Graph-Software/downloads/releases/download/languages/CSGraph-0.1.3-source.tar.gz"
   },
   {
    "id": "csound",
@@ -516,7 +516,7 @@
    ],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.0-beta",
+   "version": "0.1.1-beta",
    "systems": [
     "macos",
     "linux",
@@ -528,31 +528,38 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "FaustGraph-0.1.0-beta-macOS-app.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.0-beta-macOS-app.pkg",
-     "bytes": 84321413,
-     "sha256": "b1e2fccc8b7632af2f78fa7f582508923784ce47bf8461531acb3ff069e50c9c"
+     "file": "FaustGraph-0.1.1-beta-macOS-app.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.1-beta-macOS-app.pkg",
+     "bytes": 84798392,
+     "sha256": "86a68c91354b18f42960773360de640effceb996a05e2c1da424e99b44519dcb"
+    },
+    {
+     "system": "macos",
+     "file": "FaustGraph-0.1.1-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.1-beta-macOS.pkg",
+     "bytes": 127361277,
+     "sha256": "6c98bafeaf0778d307692f47874ab1f1f8d171dff82053366768ecd8cd525251"
     },
     {
      "system": "linux",
-     "file": "FaustGraph-0.1.0-beta-aarch64.AppImage",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.0-beta-aarch64.AppImage",
-     "bytes": 15002120,
-     "sha256": "3c1ce95a737dd888f4cd9b5325861602a81a92a90e13f3bc612e7724e33766f3"
+     "file": "FaustGraph-0.1.1-beta-aarch64.AppImage",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.1-beta-aarch64.AppImage",
+     "bytes": 15407624,
+     "sha256": "9b4fe2c44e1dce3f3ad6999b3814bc8ca789beabcf4e0e115465a88e13ddde1d"
     },
     {
      "system": "linux",
-     "file": "FaustGraph-0.1.0-beta-x86_64.AppImage",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.0-beta-x86_64.AppImage",
-     "bytes": 23669240,
-     "sha256": "4d9265ecccb477d98c024299453d234d3b23dbffcf87bbd5cf3728882a675cf4"
+     "file": "FaustGraph-0.1.1-beta-x86_64.AppImage",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.1-beta-x86_64.AppImage",
+     "bytes": 24078840,
+     "sha256": "cc810c43f16376196ce3f250eed889d4c188d5f9e2cdad7f74e7a66e7e662778"
     },
     {
      "system": "windows",
-     "file": "FaustGraph-0.1.0-beta-windows-x64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.0-beta-windows-x64.msi",
-     "bytes": 20957184,
-     "sha256": "fce77b19b7852ba288e767ee44286c55744e23b9a7a36da1164d17d57543efe7"
+     "file": "FaustGraph-0.1.1-beta-windows-x64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.1-beta-windows-x64.msi",
+     "bytes": 68570624,
+     "sha256": "aaf8cf9883a55082acf64480d02d49ad4e25fc2eeb87152933bc9032ee21fddf"
     }
    ],
    "original": {
@@ -560,7 +567,7 @@
     "author": "GRAME",
     "url": "https://faust.grame.fr"
    },
-   "source_code": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.0-beta-source.tar.gz"
+   "source_code": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.1-beta-source.tar.gz"
   },
   {
    "id": "juce-gaunafucina",
@@ -1541,7 +1548,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "test version",
-   "version": "0.3.2",
+   "version": "0.3.3",
    "systems": [
     "macos",
     "linux",
@@ -1553,34 +1560,34 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "NoteGraph-0.3.2-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.3.2-macOS.pkg",
-     "bytes": 229571659,
-     "sha256": "45fd075d49153a18e8fd4660f6557b171b0ebf833d230e012e24e4cdadeb81d7"
+     "file": "NoteGraph-0.3.3-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.3.3-macOS.pkg",
+     "bytes": 230200972,
+     "sha256": "bce08df2a8182cf1d553670959d818eb33f6445908e461331cda039a4b2547c0"
     },
     {
      "system": "linux",
-     "file": "NoteGraph-0.3.2-x86_64.AppImage",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.3.2-x86_64.AppImage",
-     "bytes": 164366840,
-     "sha256": "a0d1b6f730090c0f5fec8b5f73897f2fe4c551b8313817f65d7c2b6ca16c4995"
+     "file": "NoteGraph-0.3.3-x86_64.AppImage",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.3.3-x86_64.AppImage",
+     "bytes": 164706808,
+     "sha256": "1d75f6da8e0b060dda184bd0d4170c9e00955ae2c0b12a7b74dd91b7b5a975a3"
     },
     {
      "system": "windows",
-     "file": "NoteGraph-0.3.2-windows-arm64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.3.2-windows-arm64.msi",
-     "bytes": 154065920,
-     "sha256": "fa51a6a035219a24d6681f82fcc44e890895d603112bbc54a5f1691e89927deb"
+     "file": "NoteGraph-0.3.3-windows-arm64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.3.3-windows-arm64.msi",
+     "bytes": 154376704,
+     "sha256": "753aa4e644b7bbb191c9f18cd4efa370a3fd5cbffb37b1c22c871adaffea537d"
     },
     {
      "system": "windows",
-     "file": "NoteGraph-0.3.2-windows-x64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.3.2-windows-x64.msi",
-     "bytes": 154639872,
-     "sha256": "29a8281df4439a9a50bcdf6ff402ca8aa0979b6aa024e1a5ecfa2f659dbdd93e"
+     "file": "NoteGraph-0.3.3-windows-x64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.3.3-windows-x64.msi",
+     "bytes": 154980352,
+     "sha256": "f3fe0e1fb6ec430a1ee3e63cfbd3e020881f8298e29a229ce70cc41131cf1f8d"
     }
    ],
-   "source_code": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.3.2-source.tar.gz"
+   "source_code": "https://github.com/Graph-Software/downloads/releases/download/apps/NoteGraph-0.3.3-source.tar.gz"
   },
   {
    "id": "pdgraph",

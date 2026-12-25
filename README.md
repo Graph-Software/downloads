@@ -19,9 +19,9 @@ Download ControlGraph, open it, and install everything else from inside it. It c
 
 | Your computer | Download |
 |---|---|
-| macOS 11 or later, Apple silicon | [ControlGraph-0.1.21-arm64.dmg](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.21-arm64.dmg) |
-| macOS 11 or later, Apple silicon or Intel | [ControlGraph-0.1.21-universal.dmg](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.21-universal.dmg) |
-| macOS 10.13 or later, Intel | [ControlGraph-0.1.21-legacy.dmg](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.21-legacy.dmg) |
+| macOS 11 or later, Apple silicon | [ControlGraph-0.1.22-arm64.dmg](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.22-arm64.dmg) |
+| macOS 11 or later, Apple silicon or Intel | [ControlGraph-0.1.22-universal.dmg](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.22-universal.dmg) |
+| macOS 10.13 or later, Intel | [ControlGraph-0.1.22-legacy.dmg](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.22-legacy.dmg) |
 | Linux, x86_64 (glibc 2.35 or later, as in Ubuntu 22.04) | [ControlGraph-x86_64.AppImage](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-x86_64.AppImage) |
 | Linux, arm64 (glibc 2.35 or later, as in Ubuntu 22.04) | [ControlGraph-arm64.AppImage](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-arm64.AppImage) |
 | Windows 8.1 or later, x64 | [ControlGraph-0.1.21-x64.msi](https://github.com/Graph-Software/downloads/releases/download/apps/ControlGraph-0.1.21-x64.msi) |
