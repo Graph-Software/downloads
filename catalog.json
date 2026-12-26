@@ -2124,7 +2124,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.5-beta",
+   "version": "0.1.8-beta",
    "systems": [
     "macos",
     "linux",
@@ -2141,24 +2141,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Tabula-0.1.5-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tabula-0.1.5-beta-macOS.pkg",
-     "bytes": 31059308,
-     "sha256": "5f79d3f63614d5d2cfe92973efefc5ab3c5db112c766b2f74fc96320e8e88de7"
+     "file": "Tabula-0.1.8-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tabula-0.1.8-beta-macOS.pkg",
+     "bytes": 43127487,
+     "sha256": "4ea6fe4e8f83f004da0d875c094337a812ac3eb44ef63b9147f57a4b9ae4dabf"
     },
     {
      "system": "linux",
-     "file": "Tabula-0.1.5-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tabula-0.1.5-beta-linux-x86_64.tar.gz",
-     "bytes": 13882816,
-     "sha256": "f3d9719878f6b8669537c65e8031cfcab5123f4e791ff2d73421f954272ab70c"
+     "file": "Tabula-0.1.8-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tabula-0.1.8-beta-linux-x86_64.tar.gz",
+     "bytes": 19473553,
+     "sha256": "99b7bd1aa72e5a2f0c71ce5648360804ae4ed5855ba1015a9e0a9a0b9cd6b8fd"
     },
     {
      "system": "windows",
-     "file": "Tabula-0.1.5-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tabula-0.1.5-beta-windows-x86_64.msi",
-     "bytes": 13279744,
-     "sha256": "4c00ff92a4757123ddfed4d2beb2497fe5e96f2c451356e899bc9967388ae629"
+     "file": "Tabula-0.1.8-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tabula-0.1.8-beta-windows-x86_64.msi",
+     "bytes": 17656832,
+     "sha256": "cd56a14b405fe3b85223fe4b0d289bcad0c2aba0c8198f3f6763e3f98d617942"
     }
    ]
   },
