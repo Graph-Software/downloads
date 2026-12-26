@@ -69,7 +69,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.4-beta",
+   "version": "0.1.5-beta",
    "systems": [
     "macos",
     "linux",
@@ -86,24 +86,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Amplus-0.1.4-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Amplus-0.1.4-beta-macOS.pkg",
-     "bytes": 17542157,
-     "sha256": "37aa480d37aa8e67ffd19440f45741ed2c3e3a85ae91690ea496bf094178630f"
+     "file": "Amplus-0.1.5-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Amplus-0.1.5-beta-macOS.pkg",
+     "bytes": 17580237,
+     "sha256": "d7e1c222afe48f2f709dfa8b25ba65c214f5a5ba30671d5fed3138ce1a35206e"
     },
     {
      "system": "linux",
-     "file": "Amplus-0.1.4-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Amplus-0.1.4-beta-linux-x86_64.tar.gz",
-     "bytes": 7740573,
-     "sha256": "8dd63ade1dda84cd856cc8dc390df04ecfaf04e64a9a7163aa262e046fbeba5f"
+     "file": "Amplus-0.1.5-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Amplus-0.1.5-beta-linux-x86_64.tar.gz",
+     "bytes": 7745584,
+     "sha256": "f6e486ae7df21840635629715f04611d791986e39d4d64c492e015f34a523a70"
     },
     {
      "system": "windows",
-     "file": "Amplus-0.1.4-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Amplus-0.1.4-beta-windows-x86_64.msi",
-     "bytes": 8111616,
-     "sha256": "ead1870431d30e3b528c98db6cd39aeabfdb75f439bfcca1aa9ced8b4f771eed"
+     "file": "Amplus-0.1.5-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Amplus-0.1.5-beta-windows-x86_64.msi",
+     "bytes": 8116224,
+     "sha256": "5e0133056bbfc8d0392fe05103a2d8789878f39ef96899cfbcdc9176b1bf5aa7"
     }
    ]
   },
@@ -138,56 +138,6 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.5-beta",
-   "systems": [
-    "macos",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "VST3",
-    "AU",
-    "CLAP",
-    "LV2"
-   ],
-   "licence": "Free while in beta · closed source",
-   "install_with": "ControlGraph",
-   "downloads": [
-    {
-     "system": "macos",
-     "file": "Camera-0.1.5-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Camera-0.1.5-beta-macOS.pkg",
-     "bytes": 17958026,
-     "sha256": "c318eaa2a4dbaacefeb113cb9050844fd60b9af3aded9b628decb24bed9d2fe0"
-    },
-    {
-     "system": "linux",
-     "file": "Camera-0.1.5-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Camera-0.1.5-beta-linux-x86_64.tar.gz",
-     "bytes": 7905628,
-     "sha256": "5915c0ac2ccfa0e970f04c5fe15283aab77fc7fb0fdafb1eae82c6aed6e2c7ea"
-    },
-    {
-     "system": "windows",
-     "file": "Camera-0.1.5-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Camera-0.1.5-beta-windows-x86_64.msi",
-     "bytes": 8280576,
-     "sha256": "b8c3396281bbdc9e7fce09fd80c7a9e24be2ed3c1896d961fc2515329cacfbc6"
-    }
-   ]
-  },
-  {
-   "id": "juce-gaunaspola",
-   "name": "Clinamen",
-   "kind": "Delay",
-   "description": "Sixteen delay slots on a grid, with cross-feedback returns",
-   "section": "plugins",
-   "leaf": "audio-plugins",
-   "group": "processors",
-   "family": null,
-   "also_in": [],
-   "author": "Francesco Gauna Rizzo",
-   "status": "beta",
    "version": "0.1.6-beta",
    "systems": [
     "macos",
@@ -205,24 +155,74 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Clinamen-0.1.6-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Clinamen-0.1.6-beta-macOS.pkg",
-     "bytes": 18514297,
-     "sha256": "f130c6d212b349e6ec33d515488d10ab37e2fe3ae23a52b13733ad61531459e6"
+     "file": "Camera-0.1.6-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Camera-0.1.6-beta-macOS.pkg",
+     "bytes": 17994753,
+     "sha256": "62f8c35d70a0df808f46e0af8a425e9b94c4ee1e63433c8135d8bb1cd8bd06f8"
     },
     {
      "system": "linux",
-     "file": "Clinamen-0.1.6-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Clinamen-0.1.6-beta-linux-x86_64.tar.gz",
-     "bytes": 8203107,
-     "sha256": "504db833c9e5c52818f5598e77ee0c70c415125f8e045afc1f9b55474f13a42a"
+     "file": "Camera-0.1.6-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Camera-0.1.6-beta-linux-x86_64.tar.gz",
+     "bytes": 7912474,
+     "sha256": "09528fbe77b8084f616781d42eb73ec6c6b013d1cd666703c9292d3003174357"
     },
     {
      "system": "windows",
-     "file": "Clinamen-0.1.6-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Clinamen-0.1.6-beta-windows-x86_64.msi",
-     "bytes": 8645632,
-     "sha256": "dac747da45bf9124f13e4c4a5b958ea8e1da808c7405b4cd1322007b0013bfba"
+     "file": "Camera-0.1.6-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Camera-0.1.6-beta-windows-x86_64.msi",
+     "bytes": 8285184,
+     "sha256": "c03664b1f372dbf05ed7f68e89e281ba8d63c5a8b157b7d3cdd568fc790e67e8"
+    }
+   ]
+  },
+  {
+   "id": "juce-gaunaspola",
+   "name": "Clinamen",
+   "kind": "Delay",
+   "description": "Sixteen delay slots on a grid, with cross-feedback returns",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.7-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Clinamen-0.1.7-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Clinamen-0.1.7-beta-macOS.pkg",
+     "bytes": 18557594,
+     "sha256": "eb9f551443e5320b967ba3be5c8ce86984841214ded7d6a94697c0673c046f64"
+    },
+    {
+     "system": "linux",
+     "file": "Clinamen-0.1.7-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Clinamen-0.1.7-beta-linux-x86_64.tar.gz",
+     "bytes": 8208471,
+     "sha256": "065aa31292a8e139651bde7364f6c4deebd06aa8a7e3b5d2d828d5f255c1f12c"
+    },
+    {
+     "system": "windows",
+     "file": "Clinamen-0.1.7-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Clinamen-0.1.7-beta-windows-x86_64.msi",
+     "bytes": 8668672,
+     "sha256": "8daceab200b1016cce9e26ebe5495b29d1d3f3fe6470710f4a753b029eccf37b"
     }
    ]
   },
@@ -371,7 +371,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.5-beta",
+   "version": "0.1.6-beta",
    "systems": [
     "macos",
     "linux",
@@ -388,24 +388,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Discrimen-0.1.5-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Discrimen-0.1.5-beta-macOS.pkg",
-     "bytes": 18580322,
-     "sha256": "33c7cce278ee579eedf3e5b9d1d7b071eed0488dc8b02891f88e411de9149ada"
+     "file": "Discrimen-0.1.6-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Discrimen-0.1.6-beta-macOS.pkg",
+     "bytes": 18619450,
+     "sha256": "d82b2566567098610f5ed114aed63b57858f29e09ca0bd03d09d787a98e32579"
     },
     {
      "system": "linux",
-     "file": "Discrimen-0.1.5-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Discrimen-0.1.5-beta-linux-x86_64.tar.gz",
-     "bytes": 8213528,
-     "sha256": "5b515f3dc56663284847bb6339d1fcca614b2713b51193908ce1be7b25d4ed07"
+     "file": "Discrimen-0.1.6-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Discrimen-0.1.6-beta-linux-x86_64.tar.gz",
+     "bytes": 8220545,
+     "sha256": "6c38aaedbd265e6dc21ac9189cbbd509a472174275ec57e5cbdd223ec0111831"
     },
     {
      "system": "windows",
-     "file": "Discrimen-0.1.5-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Discrimen-0.1.5-beta-windows-x86_64.msi",
-     "bytes": 8684032,
-     "sha256": "f5eeeb7aad2bab2adb3a0c889c8ea1014c95ab07c82d26b8807f1df3c7db7129"
+     "file": "Discrimen-0.1.6-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Discrimen-0.1.6-beta-windows-x86_64.msi",
+     "bytes": 8707072,
+     "sha256": "f14c65a8eacb3edcf0bf5821966bd9f860dda543ffafaa25351af2b984a41b14"
     }
    ]
   },
@@ -442,7 +442,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.7-beta",
+   "version": "0.1.8-beta",
    "systems": [
     "macos",
     "linux",
@@ -459,24 +459,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Exemplar-0.1.7-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Exemplar-0.1.7-beta-macOS.pkg",
-     "bytes": 18057053,
-     "sha256": "11d96fffff25454478a95ca9b814e0c80699c9029443c6f6f202a10b550edfe6"
+     "file": "Exemplar-0.1.8-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Exemplar-0.1.8-beta-macOS.pkg",
+     "bytes": 18099977,
+     "sha256": "670b2b617fab3c2efd46ed973d0c88269cbda5f9cdb54b689e0f089965d22e42"
     },
     {
      "system": "linux",
-     "file": "Exemplar-0.1.7-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Exemplar-0.1.7-beta-linux-x86_64.tar.gz",
-     "bytes": 7959257,
-     "sha256": "a5c1e3b3b442a26d8b1eb3c1bf103ed5bbbff9f77db8058e1bcbdadc072ef553"
+     "file": "Exemplar-0.1.8-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Exemplar-0.1.8-beta-linux-x86_64.tar.gz",
+     "bytes": 7963613,
+     "sha256": "9bc2fc3febfe34af0913fb0b6d63bb1ad58114fc39f91b5d80cbfe12673593ec"
     },
     {
      "system": "windows",
-     "file": "Exemplar-0.1.7-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Exemplar-0.1.7-beta-windows-x86_64.msi",
-     "bytes": 8333824,
-     "sha256": "c9d93cfe7a946241e21a5b9b9de6ca24a0cf82f9a23a2df7a6e96e92659938b1"
+     "file": "Exemplar-0.1.8-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Exemplar-0.1.8-beta-windows-x86_64.msi",
+     "bytes": 8339968,
+     "sha256": "788495525b8e1af718e54a5926410497b4686f4235893bed9cec8ad0b4f6549c"
     }
    ]
   },
@@ -516,7 +516,7 @@
    ],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.1-beta",
+   "version": "0.1.2-beta",
    "systems": [
     "macos",
     "linux",
@@ -528,38 +528,38 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "FaustGraph-0.1.1-beta-macOS-app.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.1-beta-macOS-app.pkg",
-     "bytes": 84798392,
-     "sha256": "86a68c91354b18f42960773360de640effceb996a05e2c1da424e99b44519dcb"
+     "file": "FaustGraph-0.1.2-beta-macOS-app.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.2-beta-macOS-app.pkg",
+     "bytes": 84799582,
+     "sha256": "3af429f1c37d0989782ff311a412fd9d339c0cfeac7c5a78b8fe355fe7c35b26"
     },
     {
      "system": "macos",
-     "file": "FaustGraph-0.1.1-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.1-beta-macOS.pkg",
-     "bytes": 127361277,
-     "sha256": "6c98bafeaf0778d307692f47874ab1f1f8d171dff82053366768ecd8cd525251"
+     "file": "FaustGraph-0.1.2-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.2-beta-macOS.pkg",
+     "bytes": 127436697,
+     "sha256": "1fb2a4d1e88a5d77b7dc4497f604fc446135edc57a5b66450fdeba9a69a5cf70"
     },
     {
      "system": "linux",
-     "file": "FaustGraph-0.1.1-beta-aarch64.AppImage",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.1-beta-aarch64.AppImage",
-     "bytes": 15407624,
-     "sha256": "9b4fe2c44e1dce3f3ad6999b3814bc8ca789beabcf4e0e115465a88e13ddde1d"
+     "file": "FaustGraph-0.1.2-beta-aarch64.AppImage",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.2-beta-aarch64.AppImage",
+     "bytes": 41843208,
+     "sha256": "fbb4b3368296414fcc35ae05b9efa16f8075afdbed534466caa9267df6cc347a"
     },
     {
      "system": "linux",
-     "file": "FaustGraph-0.1.1-beta-x86_64.AppImage",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.1-beta-x86_64.AppImage",
-     "bytes": 24078840,
-     "sha256": "cc810c43f16376196ce3f250eed889d4c188d5f9e2cdad7f74e7a66e7e662778"
+     "file": "FaustGraph-0.1.2-beta-x86_64.AppImage",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.2-beta-x86_64.AppImage",
+     "bytes": 51882488,
+     "sha256": "281f254f2f17fee2f36f22040293c72f79b5c557836f885638f273e676b44fab"
     },
     {
      "system": "windows",
-     "file": "FaustGraph-0.1.1-beta-windows-x64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.1-beta-windows-x64.msi",
-     "bytes": 68570624,
-     "sha256": "aaf8cf9883a55082acf64480d02d49ad4e25fc2eeb87152933bc9032ee21fddf"
+     "file": "FaustGraph-0.1.2-beta-windows-x64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.2-beta-windows-x64.msi",
+     "bytes": 68570112,
+     "sha256": "e4bcba6c414d309fbeb96fde84b828c5d6cdb95ea23d2e8231a078b1e3b327c3"
     }
    ],
    "original": {
@@ -567,7 +567,7 @@
     "author": "GRAME",
     "url": "https://faust.grame.fr"
    },
-   "source_code": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.1-beta-source.tar.gz"
+   "source_code": "https://github.com/Graph-Software/downloads/releases/download/languages/FaustGraph-0.1.2-beta-source.tar.gz"
   },
   {
    "id": "juce-gaunafucina",
@@ -581,7 +581,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.6-beta",
+   "version": "0.1.7-beta",
    "systems": [
     "macos",
     "linux",
@@ -598,24 +598,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Fornax-0.1.6-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Fornax-0.1.6-beta-macOS.pkg",
-     "bytes": 18294985,
-     "sha256": "61c9fd1250947dbbb46cff3cb741bc98ec9eba5b099c8a8acae511efda736292"
+     "file": "Fornax-0.1.7-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Fornax-0.1.7-beta-macOS.pkg",
+     "bytes": 18339649,
+     "sha256": "03de23cbe9680be0a42c11a34bf335da02da36d2d4c553e85ce707a83c8871ac"
     },
     {
      "system": "linux",
-     "file": "Fornax-0.1.6-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Fornax-0.1.6-beta-linux-x86_64.tar.gz",
-     "bytes": 8040965,
-     "sha256": "00dff9373e3f1f5f9bd9f4958792b57a445e79c80cc1e8861eca775fd97247f2"
+     "file": "Fornax-0.1.7-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Fornax-0.1.7-beta-linux-x86_64.tar.gz",
+     "bytes": 8049395,
+     "sha256": "9c6707975a986b119f1651c46e1954874ef38b4d6b2f7140aa3aadd2fd7d8de6"
     },
     {
      "system": "windows",
-     "file": "Fornax-0.1.6-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Fornax-0.1.6-beta-windows-x86_64.msi",
-     "bytes": 8442880,
-     "sha256": "bb6d4d472f50b29988225f126c7614a648b56f90edcb2828b753ccad16f93cf7"
+     "file": "Fornax-0.1.7-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Fornax-0.1.7-beta-windows-x86_64.msi",
+     "bytes": 8450560,
+     "sha256": "7d76adecc2a4b8f60f8d835d126e947e58f747bf7e7000b2dd7ee17da3dd23df"
     }
    ]
   },
@@ -1135,7 +1135,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.2-beta",
+   "version": "0.1.3-beta",
    "systems": [
     "macos",
     "linux",
@@ -1152,24 +1152,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Genesis-0.1.2-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Genesis-0.1.2-beta-macOS.pkg",
-     "bytes": 22950786,
-     "sha256": "56345e5d65e519c71fdaf03272dc391459ade8387e2369fe96df792b0ff25bb8"
+     "file": "Genesis-0.1.3-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Genesis-0.1.3-beta-macOS.pkg",
+     "bytes": 23069364,
+     "sha256": "b4d2213135180c1882f7c78fee6a278f037df8041634ea6496b15bbebf820e88"
     },
     {
      "system": "linux",
-     "file": "Genesis-0.1.2-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Genesis-0.1.2-beta-linux-x86_64.tar.gz",
-     "bytes": 10823839,
-     "sha256": "a08a01d1adb3774f5c48c2d1e54d8c8a4455879012915ca5dbb9bbf856ff2298"
+     "file": "Genesis-0.1.3-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Genesis-0.1.3-beta-linux-x86_64.tar.gz",
+     "bytes": 10878344,
+     "sha256": "fc6879f2cc19cb914fe79c2e37419f11a8a9b9271c80cfdae0f7592d6362a741"
     },
     {
      "system": "windows",
-     "file": "Genesis-0.1.2-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Genesis-0.1.2-beta-windows-x86_64.msi",
-     "bytes": 11389440,
-     "sha256": "35cc009e80544fc7cd11f8f07473fc03b07da6ebb56fe81ac563a0d475e437ca"
+     "file": "Genesis-0.1.3-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Genesis-0.1.3-beta-windows-x86_64.msi",
+     "bytes": 11381248,
+     "sha256": "7265300f6d12545f72c0cc503c4702c5382f7921f4a195d6d9c92a32969ddb93"
     }
    ]
   },
@@ -1206,7 +1206,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.5-beta",
+   "version": "0.1.6-beta",
    "systems": [
     "macos",
     "linux",
@@ -1223,24 +1223,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Limes-0.1.5-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Limes-0.1.5-beta-macOS.pkg",
-     "bytes": 17693638,
-     "sha256": "dd9fc6f55c0cee5f9c1a0d9e7fb467ffd1ca63e3c8714beca7187f70aa4c732e"
+     "file": "Limes-0.1.6-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Limes-0.1.6-beta-macOS.pkg",
+     "bytes": 17731774,
+     "sha256": "82d243f4dc6a6b7362e630e8b5f46c70e2df3f59b0e543f9979ee1659bbeb7bb"
     },
     {
      "system": "linux",
-     "file": "Limes-0.1.5-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Limes-0.1.5-beta-linux-x86_64.tar.gz",
-     "bytes": 7796356,
-     "sha256": "284cf4ebd5af77d5bd94b9cb4a2429f63088ed23bdd7dbe582e94bb2ced4ec98"
+     "file": "Limes-0.1.6-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Limes-0.1.6-beta-linux-x86_64.tar.gz",
+     "bytes": 7806340,
+     "sha256": "248686193340be3b1d335c4da4eea733d22b9da1a563313a19c69ef3e0c3b560"
     },
     {
      "system": "windows",
-     "file": "Limes-0.1.5-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Limes-0.1.5-beta-windows-x86_64.msi",
-     "bytes": 8165376,
-     "sha256": "6a8efceb9ba8d3862aa90f23f59dbe2939abab22e5e8001d6b71b7d3929be7a9"
+     "file": "Limes-0.1.6-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Limes-0.1.6-beta-windows-x86_64.msi",
+     "bytes": 8186368,
+     "sha256": "5c8c15a32d76604f7b88a60381e82e32f43defb0051a21e9ea7d1f67e788a6ba"
     }
    ]
   },
@@ -1256,7 +1256,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.7-beta",
+   "version": "0.1.8-beta",
    "systems": [
     "macos",
     "linux",
@@ -1273,24 +1273,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Mensura-0.1.7-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Mensura-0.1.7-beta-macOS.pkg",
-     "bytes": 22220320,
-     "sha256": "ea117f9dbe0beac2e22e1de7af8c6c5f0a4cafb38d608cb9483755fc006aefe7"
+     "file": "Mensura-0.1.8-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Mensura-0.1.8-beta-macOS.pkg",
+     "bytes": 22258800,
+     "sha256": "d5498a528866211a7155b7dded13bbf9f0344b6233cd38712ea535670df0427e"
     },
     {
      "system": "linux",
-     "file": "Mensura-0.1.7-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Mensura-0.1.7-beta-linux-x86_64.tar.gz",
-     "bytes": 9599885,
-     "sha256": "dc93f70ba650ca6a68b274d74b7826d4d415d39f6bb42f1a3ca12e1724120820"
+     "file": "Mensura-0.1.8-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Mensura-0.1.8-beta-linux-x86_64.tar.gz",
+     "bytes": 9610669,
+     "sha256": "daa93f20b7068d08c66c3d4ac78d3c8fbd8a1960841bc551da0de38b4fed33b9"
     },
     {
      "system": "windows",
-     "file": "Mensura-0.1.7-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Mensura-0.1.7-beta-windows-x86_64.msi",
-     "bytes": 9947648,
-     "sha256": "79c9c4416bd75097618a190ea1c8c484edaa42b3699738524da1cfe4b5b9ef8e"
+     "file": "Mensura-0.1.8-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Mensura-0.1.8-beta-windows-x86_64.msi",
+     "bytes": 9946624,
+     "sha256": "823996ae8cef2f1da8241923eb7afacc5fa400eeb10b27c34ed438fc758b48ce"
     }
    ]
   },
@@ -1299,106 +1299,6 @@
    "name": "Moderator",
    "kind": "Compressor · Expander · Gate · Limiter",
    "description": "Compressor and expander, upward and downward, on a single curve",
-   "section": "plugins",
-   "leaf": "audio-plugins",
-   "group": "processors",
-   "family": null,
-   "also_in": [],
-   "author": "Francesco Gauna Rizzo",
-   "status": "beta",
-   "version": "0.1.5-beta",
-   "systems": [
-    "macos",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "VST3",
-    "AU",
-    "CLAP",
-    "LV2"
-   ],
-   "licence": "Free while in beta · closed source",
-   "install_with": "ControlGraph",
-   "downloads": [
-    {
-     "system": "macos",
-     "file": "Moderator-0.1.5-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Moderator-0.1.5-beta-macOS.pkg",
-     "bytes": 18205788,
-     "sha256": "f4bae0d40f7a106e14e773ddb243e44db07a7f33b42fe6d3ff4d02c18c49139a"
-    },
-    {
-     "system": "linux",
-     "file": "Moderator-0.1.5-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Moderator-0.1.5-beta-linux-x86_64.tar.gz",
-     "bytes": 8006713,
-     "sha256": "45c642fe419f3110cca58d60c1b77329f2fb2d4824f8a4f33e52cf8f461c559f"
-    },
-    {
-     "system": "windows",
-     "file": "Moderator-0.1.5-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Moderator-0.1.5-beta-windows-x86_64.msi",
-     "bytes": 8382464,
-     "sha256": "a5c54cb64f9ce4a0e120f291d64632b5ff8083bcddc984e50dcb9f86e9dad0f7"
-    }
-   ]
-  },
-  {
-   "id": "juce-gaunamodo",
-   "name": "Modus",
-   "kind": "MIDI effect",
-   "description": "MIDI effect: scale quantizer, chord generator, arpeggiator and phrase sequencer",
-   "section": "plugins",
-   "leaf": "audio-plugins",
-   "group": "processors",
-   "family": null,
-   "also_in": [],
-   "author": "Francesco Gauna Rizzo",
-   "status": "beta",
-   "version": "0.1.3-beta",
-   "systems": [
-    "macos",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "VST3",
-    "AU",
-    "CLAP",
-    "LV2"
-   ],
-   "licence": "Free while in beta · closed source",
-   "install_with": "ControlGraph",
-   "downloads": [
-    {
-     "system": "macos",
-     "file": "Modus-0.1.3-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Modus-0.1.3-beta-macOS.pkg",
-     "bytes": 17541496,
-     "sha256": "3621417aed6bb7a4861f07312fbb3ac0618d2ab191f5e1f348991d9f189d40ef"
-    },
-    {
-     "system": "linux",
-     "file": "Modus-0.1.3-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Modus-0.1.3-beta-linux-x86_64.tar.gz",
-     "bytes": 7735107,
-     "sha256": "afe66971109e17aa88086ba538d47d91bc8bae543e8800e894340802541013d8"
-    },
-    {
-     "system": "windows",
-     "file": "Modus-0.1.3-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Modus-0.1.3-beta-windows-x86_64.msi",
-     "bytes": 8115200,
-     "sha256": "1069abc978bd22e4dbd276df5609b91c874a82cd2aad8f6c16dfd18b9477164c"
-    }
-   ]
-  },
-  {
-   "id": "juce-gaunacaleidoscopio",
-   "name": "Multitudo",
-   "kind": "Chorus · Flanger · Phaser · Tremolo",
-   "description": "Modulation multi-effect: 8 slots on a grid, with a return matrix and tempo modulators",
    "section": "plugins",
    "leaf": "audio-plugins",
    "group": "processors",
@@ -1423,24 +1323,124 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Multitudo-0.1.6-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Multitudo-0.1.6-beta-macOS.pkg",
-     "bytes": 18335615,
-     "sha256": "32ca08012b4f393473dbff21e83c4a2205b703a9034da52847728c07a0ee0cda"
+     "file": "Moderator-0.1.6-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Moderator-0.1.6-beta-macOS.pkg",
+     "bytes": 18249017,
+     "sha256": "e80219233a474ea1f276198181f1539264826c413c962ca1d12a848c5d97b3a2"
     },
     {
      "system": "linux",
-     "file": "Multitudo-0.1.6-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Multitudo-0.1.6-beta-linux-x86_64.tar.gz",
-     "bytes": 8089265,
-     "sha256": "34aefef865975a19cb25e815ae1361e6ab03a9f3c154a6fbbfed6a53588a5116"
+     "file": "Moderator-0.1.6-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Moderator-0.1.6-beta-linux-x86_64.tar.gz",
+     "bytes": 8016606,
+     "sha256": "6fdfccdca9acee54990c04f3c05f9f9a80feae7da2f1f89ae847f9744d3ac576"
     },
     {
      "system": "windows",
-     "file": "Multitudo-0.1.6-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Multitudo-0.1.6-beta-windows-x86_64.msi",
-     "bytes": 8461312,
-     "sha256": "9f7189d16c1670b791d18d3a99986b02da0f47982f05d72de0071fb0dbc6ed51"
+     "file": "Moderator-0.1.6-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Moderator-0.1.6-beta-windows-x86_64.msi",
+     "bytes": 8411136,
+     "sha256": "908e423c6860cdb5c3009e80ddf1b46fcc4d3854628d37229ca696b459538b65"
+    }
+   ]
+  },
+  {
+   "id": "juce-gaunamodo",
+   "name": "Modus",
+   "kind": "MIDI effect",
+   "description": "MIDI effect: scale quantizer, chord generator, arpeggiator and phrase sequencer",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.4-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Modus-0.1.4-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Modus-0.1.4-beta-macOS.pkg",
+     "bytes": 17579083,
+     "sha256": "5c67fd144e8bf3712cb2358c36b84f602089f3b996b5eab15db9bb505f91333c"
+    },
+    {
+     "system": "linux",
+     "file": "Modus-0.1.4-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Modus-0.1.4-beta-linux-x86_64.tar.gz",
+     "bytes": 7740676,
+     "sha256": "2ac882dc8aec06f5a282b549d867ecec9f0acd002daf6eb6ff0bbc0715539f28"
+    },
+    {
+     "system": "windows",
+     "file": "Modus-0.1.4-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Modus-0.1.4-beta-windows-x86_64.msi",
+     "bytes": 8122368,
+     "sha256": "e0b871bce4ccfe8a808dbd2a478165dd9358e12e79d1fa3670b9e289091637a4"
+    }
+   ]
+  },
+  {
+   "id": "juce-gaunacaleidoscopio",
+   "name": "Multitudo",
+   "kind": "Chorus · Flanger · Phaser · Tremolo",
+   "description": "Modulation multi-effect: 8 slots on a grid, with a return matrix and tempo modulators",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.7-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Multitudo-0.1.7-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Multitudo-0.1.7-beta-macOS.pkg",
+     "bytes": 18377065,
+     "sha256": "8a876e2a94de9b5d111862f280a778da63383d3cc0af0929daf86e6054d07786"
+    },
+    {
+     "system": "linux",
+     "file": "Multitudo-0.1.7-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Multitudo-0.1.7-beta-linux-x86_64.tar.gz",
+     "bytes": 8095537,
+     "sha256": "75eae2bced97e4d62d96efc80f352bcadccc6e67e41333982056df623af2f699"
+    },
+    {
+     "system": "windows",
+     "file": "Multitudo-0.1.7-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Multitudo-0.1.7-beta-windows-x86_64.msi",
+     "bytes": 8477184,
+     "sha256": "b05e5c30cf8a36d65f15f9284baa329c88cedfed4ce898d94064a5e677bc7baa"
     }
    ]
   },
@@ -1498,7 +1498,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.6-beta",
+   "version": "0.1.7-beta",
    "systems": [
     "macos",
     "linux",
@@ -1515,24 +1515,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Norma-0.1.6-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Norma-0.1.6-beta-macOS.pkg",
-     "bytes": 22675409,
-     "sha256": "947952538ca06129b47f6f2ece9144b3f38ea3ca5a008c98beb6269c0846bd36"
+     "file": "Norma-0.1.7-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Norma-0.1.7-beta-macOS.pkg",
+     "bytes": 22718164,
+     "sha256": "6127cba1c8582d9c13543785bcee962978b23e397484c6fc8a0e92b564ee8a6e"
     },
     {
      "system": "linux",
-     "file": "Norma-0.1.6-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Norma-0.1.6-beta-linux-x86_64.tar.gz",
-     "bytes": 9808586,
-     "sha256": "9e9c34bf3d47a191d520f30c9efef169739ce64bf8a9097e647f0792c9bfeaa8"
+     "file": "Norma-0.1.7-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Norma-0.1.7-beta-linux-x86_64.tar.gz",
+     "bytes": 9813822,
+     "sha256": "b09c013a21240c55461711c35a909edd363b5599bb29f1437475d38c2359d476"
     },
     {
      "system": "windows",
-     "file": "Norma-0.1.6-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Norma-0.1.6-beta-windows-x86_64.msi",
-     "bytes": 10162688,
-     "sha256": "50c4cc4bcd55970b70bbe0552d1f93ca08e285124daf920ae5f584eed858f6f9"
+     "file": "Norma-0.1.7-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Norma-0.1.7-beta-windows-x86_64.msi",
+     "bytes": 10168832,
+     "sha256": "8b8f43aa733443474505b2201ea612aa0dabfe881e9991e76db69629ce3f9750"
     }
    ]
   },
@@ -1645,7 +1645,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.5-beta",
+   "version": "0.1.6-beta",
    "systems": [
     "macos",
     "linux",
@@ -1662,24 +1662,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Pendulum-0.1.5-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Pendulum-0.1.5-beta-macOS.pkg",
-     "bytes": 17627170,
-     "sha256": "78cadfc2a0acc2726e27b7fa9434564864b34754eab3f57b92f93709270fd6eb"
+     "file": "Pendulum-0.1.6-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Pendulum-0.1.6-beta-macOS.pkg",
+     "bytes": 17660927,
+     "sha256": "e893a5ba0fdf9dba0225b48208b58aa01ded3ac630df7581ef64774267366997"
     },
     {
      "system": "linux",
-     "file": "Pendulum-0.1.5-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Pendulum-0.1.5-beta-linux-x86_64.tar.gz",
-     "bytes": 7764323,
-     "sha256": "2a3b5472feebba2654dec301789fbcdfc4ce138d44e7bb3a35a4a76a012697d8"
+     "file": "Pendulum-0.1.6-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Pendulum-0.1.6-beta-linux-x86_64.tar.gz",
+     "bytes": 7768093,
+     "sha256": "897334c0c01df9be8ce0d6f34fcb2fb735053576fd3110e25f016c3d9ee919ae"
     },
     {
      "system": "windows",
-     "file": "Pendulum-0.1.5-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Pendulum-0.1.5-beta-windows-x86_64.msi",
-     "bytes": 8137216,
-     "sha256": "99923296144986109827c4981689baf74e68f6976f8a02d7ac59da1f153a5adc"
+     "file": "Pendulum-0.1.6-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Pendulum-0.1.6-beta-windows-x86_64.msi",
+     "bytes": 8140800,
+     "sha256": "2de76cf63bae0fb3392b16730e952d2c1efb5a467c15a80ab8f931019448d6b9"
     }
    ]
   },
@@ -1695,7 +1695,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.4-beta",
+   "version": "0.1.5-beta",
    "systems": [
     "macos",
     "linux",
@@ -1712,24 +1712,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Persona-0.1.4-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Persona-0.1.4-beta-macOS.pkg",
-     "bytes": 18151925,
-     "sha256": "af801356c8975a28c7a1377ceae8b2d6bb6a08604e483ab2fe739ef1694a7ba1"
+     "file": "Persona-0.1.5-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Persona-0.1.5-beta-macOS.pkg",
+     "bytes": 18195310,
+     "sha256": "9f74e0a1a97e9087a700d76ee7cf0c02a6b1f9bafd07ecd5a5bee7e19e9f9c01"
     },
     {
      "system": "linux",
-     "file": "Persona-0.1.4-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Persona-0.1.4-beta-linux-x86_64.tar.gz",
-     "bytes": 7992334,
-     "sha256": "3777c3302051c968a59ebeb644c4ed2b5b6bf340ce813b224dbdcc337fb79032"
+     "file": "Persona-0.1.5-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Persona-0.1.5-beta-linux-x86_64.tar.gz",
+     "bytes": 8001980,
+     "sha256": "682380d1e6b43321fd1751f67de5188b1359a3caa7071a9ac57fcda9bdff9a2f"
     },
     {
      "system": "windows",
-     "file": "Persona-0.1.4-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Persona-0.1.4-beta-windows-x86_64.msi",
-     "bytes": 8391168,
-     "sha256": "7228f06bf9b6e39bde82f6b2112041f9e1ab3df59a1e784d5ce9b7bf9704c3dc"
+     "file": "Persona-0.1.5-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Persona-0.1.5-beta-windows-x86_64.msi",
+     "bytes": 8411136,
+     "sha256": "803f59e8f318226e6eb390016ce05556bc05ab653f4e5ea4043cc9a80dde5bdf"
     }
    ]
   },
@@ -1745,7 +1745,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.5-beta",
+   "version": "0.1.6-beta",
    "systems": [
     "macos",
     "linux",
@@ -1762,24 +1762,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Pulsus-0.1.5-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Pulsus-0.1.5-beta-macOS.pkg",
-     "bytes": 44606665,
-     "sha256": "76de4325506517e1a94934df633812cf2f294ff849ab0d97b1a0bbd2a933efc7"
+     "file": "Pulsus-0.1.6-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Pulsus-0.1.6-beta-macOS.pkg",
+     "bytes": 44648582,
+     "sha256": "792136410293c4c303273bc74eeb24314d380533107b4f1f08cfec63a10fbea9"
     },
     {
      "system": "linux",
-     "file": "Pulsus-0.1.5-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Pulsus-0.1.5-beta-linux-x86_64.tar.gz",
-     "bytes": 31706744,
-     "sha256": "b2eabf540438b7682cbaaa7587dab4ce827974bf6e0f9e7f5d123ee8784d1761"
+     "file": "Pulsus-0.1.6-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Pulsus-0.1.6-beta-linux-x86_64.tar.gz",
+     "bytes": 31712403,
+     "sha256": "3528dfa94ed168bba7c016613ea711c89977038b465ddc05b2eaa80c995bdd66"
     },
     {
      "system": "windows",
-     "file": "Pulsus-0.1.5-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Pulsus-0.1.5-beta-windows-x86_64.msi",
-     "bytes": 32283648,
-     "sha256": "f407e28cf74592d6e1e3447fa4eb53fc06e61742a215f3f1575c1f24895567ad"
+     "file": "Pulsus-0.1.6-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Pulsus-0.1.6-beta-windows-x86_64.msi",
+     "bytes": 32284672,
+     "sha256": "a092641dd7989eb3384f4914102583e98a5ec3b4437fee9272739dfa63f0b38f"
     }
    ]
   },
@@ -1795,7 +1795,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.6-beta",
+   "version": "0.1.7-beta",
    "systems": [
     "macos",
     "linux",
@@ -1812,24 +1812,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Rigor-0.1.6-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Rigor-0.1.6-beta-macOS.pkg",
-     "bytes": 17877392,
-     "sha256": "a8076a8dd8dec3b8d6922635c2caaa1c13a5a990836553f4a010d6931fcacc13"
+     "file": "Rigor-0.1.7-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Rigor-0.1.7-beta-macOS.pkg",
+     "bytes": 17917390,
+     "sha256": "d760193bd7c74122655b5201b910b61e866f0f0ccaf1d8c8320929a1805e0dbc"
     },
     {
      "system": "linux",
-     "file": "Rigor-0.1.6-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Rigor-0.1.6-beta-linux-x86_64.tar.gz",
-     "bytes": 7871473,
-     "sha256": "78dd76a65339e282dff036ffa8158cf4ef47c928d58e7ca152890cc7d18ede33"
+     "file": "Rigor-0.1.7-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Rigor-0.1.7-beta-linux-x86_64.tar.gz",
+     "bytes": 7879945,
+     "sha256": "e4c6f63100a439869581b65ecc8047a5ebfe888855dc0076a58bcc5803ff9f39"
     },
     {
      "system": "windows",
-     "file": "Rigor-0.1.6-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Rigor-0.1.6-beta-windows-x86_64.msi",
-     "bytes": 8233984,
-     "sha256": "109a7cfd1f264a50c61c6bd2c4d1d498019c434c219b0e142bf515fdcb8a9f34"
+     "file": "Rigor-0.1.7-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Rigor-0.1.7-beta-windows-x86_64.msi",
+     "bytes": 8249856,
+     "sha256": "90fce48bd3e829483003fd85d3f14cde988fd07120e4719c36086943daac9212"
     }
    ]
   },
@@ -1845,7 +1845,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.4-beta",
+   "version": "0.1.5-beta",
    "systems": [
     "macos",
     "linux",
@@ -1862,24 +1862,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Seges-0.1.4-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Seges-0.1.4-beta-macOS.pkg",
-     "bytes": 17628818,
-     "sha256": "b1e7d9ae6b04ee3826da58dd5c282f83941e985358afb2ec69ae6dbe1d42d2a5"
+     "file": "Seges-0.1.5-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Seges-0.1.5-beta-macOS.pkg",
+     "bytes": 17669834,
+     "sha256": "8d47333f9903a404556691b60d78c5238796c340298556c3535b4ff190a52fbb"
     },
     {
      "system": "linux",
-     "file": "Seges-0.1.4-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Seges-0.1.4-beta-linux-x86_64.tar.gz",
-     "bytes": 7762164,
-     "sha256": "a54b1672aa9ba35d8c7f5e003b876abf22b749bd1bd3aafae3ee98c3e0aefc5f"
+     "file": "Seges-0.1.5-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Seges-0.1.5-beta-linux-x86_64.tar.gz",
+     "bytes": 7768763,
+     "sha256": "93fb5fae28d62a54378a9be838bcacaf661166d5336228f8b664bb572dff9951"
     },
     {
      "system": "windows",
-     "file": "Seges-0.1.4-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Seges-0.1.4-beta-windows-x86_64.msi",
-     "bytes": 8131584,
-     "sha256": "4929af7b0497f739e6cf6294b68808ec2ce735f84425d874bf567d0b403c0a65"
+     "file": "Seges-0.1.5-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Seges-0.1.5-beta-windows-x86_64.msi",
+     "bytes": 8135680,
+     "sha256": "7cf0931f5fc775c33265068188028ce52aaa4395562397435a1df163ea1f2d45"
     }
    ]
   },
@@ -1888,56 +1888,6 @@
    "name": "Sibilus",
    "kind": "De-esser · Compressor",
    "description": "De-esser: wide band or split band, with a filtered detector",
-   "section": "plugins",
-   "leaf": "audio-plugins",
-   "group": "processors",
-   "family": null,
-   "also_in": [],
-   "author": "Francesco Gauna Rizzo",
-   "status": "beta",
-   "version": "0.1.4-beta",
-   "systems": [
-    "macos",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "VST3",
-    "AU",
-    "CLAP",
-    "LV2"
-   ],
-   "licence": "Free while in beta · closed source",
-   "install_with": "ControlGraph",
-   "downloads": [
-    {
-     "system": "macos",
-     "file": "Sibilus-0.1.4-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sibilus-0.1.4-beta-macOS.pkg",
-     "bytes": 17729651,
-     "sha256": "b4d9ded7c6dfa1716f471c26c0d7b163187788b26ad41630915f9c8210097605"
-    },
-    {
-     "system": "linux",
-     "file": "Sibilus-0.1.4-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sibilus-0.1.4-beta-linux-x86_64.tar.gz",
-     "bytes": 7820405,
-     "sha256": "41deef44555e9ab612d3dc3ba3ee29c8bf0aa9441229c8ca670b501daba524fc"
-    },
-    {
-     "system": "windows",
-     "file": "Sibilus-0.1.4-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sibilus-0.1.4-beta-windows-x86_64.msi",
-     "bytes": 8184832,
-     "sha256": "500e35d5d45601f4e90ae270b78ae5e4b19d837c4ec4cfd64162dddcb6a0e928"
-    }
-   ]
-  },
-  {
-   "id": "juce-gaunaventaglio",
-   "name": "Siparium",
-   "kind": "Surround · Ambisonic",
-   "description": "The decoder: a scene back to speakers or headphones, with stereo upmix and surround downmix",
    "section": "plugins",
    "leaf": "audio-plugins",
    "group": "processors",
@@ -1962,86 +1912,36 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Siparium-0.1.5-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Siparium-0.1.5-beta-macOS.pkg",
-     "bytes": 17850675,
-     "sha256": "eeedeb604eaaef6051e0999c066dadd57a264f571dd699d6275420a330df3d33"
+     "file": "Sibilus-0.1.5-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sibilus-0.1.5-beta-macOS.pkg",
+     "bytes": 17770126,
+     "sha256": "cef075e45bcacae6ad7b852964c0768b4eca4f5372afd5730dbce9f12b46e2e1"
     },
     {
      "system": "linux",
-     "file": "Siparium-0.1.5-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Siparium-0.1.5-beta-linux-x86_64.tar.gz",
-     "bytes": 7848534,
-     "sha256": "80f7ca49bc20ca2bb63061b909e3ee1924c3c75e86af180e613a035ace38da27"
+     "file": "Sibilus-0.1.5-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sibilus-0.1.5-beta-linux-x86_64.tar.gz",
+     "bytes": 7826965,
+     "sha256": "f3d69377c52f2ebae4c2ed4ce4ec4fab6cfe27f279ded7a9e232017c474a0b79"
     },
     {
      "system": "windows",
-     "file": "Siparium-0.1.5-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Siparium-0.1.5-beta-windows-x86_64.msi",
-     "bytes": 8237568,
-     "sha256": "5b17c729e8f20e256c81fc04341e2e461f636c7296959f9873fdf37d1b9507b2"
+     "file": "Sibilus-0.1.5-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sibilus-0.1.5-beta-windows-x86_64.msi",
+     "bytes": 8188928,
+     "sha256": "a995252bb15e714ad13ee92803e9a126c09b059b8486bdde535c42f27ae456c1"
     }
    ]
   },
   {
-   "id": "juce-gaunabussola",
-   "name": "Situs",
+   "id": "juce-gaunaventaglio",
+   "name": "Siparium",
    "kind": "Surround · Ambisonic",
-   "description": "The panner: a source becomes a scene",
+   "description": "The decoder: a scene back to speakers or headphones, with stereo upmix and surround downmix",
    "section": "plugins",
    "leaf": "audio-plugins",
    "group": "processors",
    "family": null,
-   "also_in": [],
-   "author": "Francesco Gauna Rizzo",
-   "status": "beta",
-   "version": "0.1.4-beta",
-   "systems": [
-    "macos",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "VST3",
-    "AU",
-    "CLAP",
-    "LV2"
-   ],
-   "licence": "Free while in beta · closed source",
-   "install_with": "ControlGraph",
-   "downloads": [
-    {
-     "system": "macos",
-     "file": "Situs-0.1.4-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Situs-0.1.4-beta-macOS.pkg",
-     "bytes": 17613370,
-     "sha256": "9229e2ab1afd5efd07d2cd04426224bc77401183df6848ae67c53a1cd0794116"
-    },
-    {
-     "system": "linux",
-     "file": "Situs-0.1.4-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Situs-0.1.4-beta-linux-x86_64.tar.gz",
-     "bytes": 7754424,
-     "sha256": "c19d2d2906a0f46e7297e89caa7da269f9ab086bf86e166c622a4a6aaf9f8c4f"
-    },
-    {
-     "system": "windows",
-     "file": "Situs-0.1.4-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Situs-0.1.4-beta-windows-x86_64.msi",
-     "bytes": 8134656,
-     "sha256": "138ed1652e67658912a009fa6658da9e5e7d477f7fc73bd4294be399d13403e5"
-    }
-   ]
-  },
-  {
-   "id": "juce-gaunasonda",
-   "name": "Sonda",
-   "kind": "Sampler",
-   "description": "Multisample sampler with key zones: five playback modes, grains and string",
-   "section": "plugins",
-   "leaf": "audio-plugins",
-   "group": "instruments",
-   "family": "samplers",
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
@@ -2062,24 +1962,124 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Sonda-0.1.6-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sonda-0.1.6-beta-macOS.pkg",
-     "bytes": 101062234,
-     "sha256": "9da0ba73b2a646c4227d355c252cc3cef0b0a21a41f74e8cf748a32ea908461b"
+     "file": "Siparium-0.1.6-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Siparium-0.1.6-beta-macOS.pkg",
+     "bytes": 17916080,
+     "sha256": "f021fe19152216fd260113d7eefc401af25dc49e0f59041fb20af8abb88c6c19"
     },
     {
      "system": "linux",
-     "file": "Sonda-0.1.6-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sonda-0.1.6-beta-linux-x86_64.tar.gz",
-     "bytes": 86913371,
-     "sha256": "4b1f49c17f090046cd0cb6607e5810a98f64e33ab18b861e2b186698b09566c8"
+     "file": "Siparium-0.1.6-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Siparium-0.1.6-beta-linux-x86_64.tar.gz",
+     "bytes": 7864588,
+     "sha256": "bf9c2a42fe91d81cdaad08dcb87754ab40fa23f4711378014b42439ec114ee5d"
     },
     {
      "system": "windows",
-     "file": "Sonda-0.1.6-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sonda-0.1.6-beta-windows-x86_64.msi",
-     "bytes": 88522240,
-     "sha256": "f8dcfd22c6e57141f0ee1b9c2e82f2f5be640ea0bb5a81f0732e1631e4b8b842"
+     "file": "Siparium-0.1.6-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Siparium-0.1.6-beta-windows-x86_64.msi",
+     "bytes": 8258048,
+     "sha256": "d8eb93b7f4e2b24aac0c32d0feaa82656930f7646fff33e57db623d08825d756"
+    }
+   ]
+  },
+  {
+   "id": "juce-gaunabussola",
+   "name": "Situs",
+   "kind": "Surround · Ambisonic",
+   "description": "The panner: a source becomes a scene",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "processors",
+   "family": null,
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.5-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Situs-0.1.5-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Situs-0.1.5-beta-macOS.pkg",
+     "bytes": 17659746,
+     "sha256": "7f62891395aa6a420dee75e0f2088943014a866b3363958569a9e38856609d99"
+    },
+    {
+     "system": "linux",
+     "file": "Situs-0.1.5-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Situs-0.1.5-beta-linux-x86_64.tar.gz",
+     "bytes": 7764611,
+     "sha256": "96b2d416e201fa1b7d07984f22bef93e0096c90887ed6f27383ad63535fa1016"
+    },
+    {
+     "system": "windows",
+     "file": "Situs-0.1.5-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Situs-0.1.5-beta-windows-x86_64.msi",
+     "bytes": 8142848,
+     "sha256": "269ff6f0e491d8bcb5058a47256f171f759b7c1ad06bc5fa7f5e7ce78249ba34"
+    }
+   ]
+  },
+  {
+   "id": "juce-gaunasonda",
+   "name": "Sonda",
+   "kind": "Sampler",
+   "description": "Multisample sampler with key zones: five playback modes, grains and string",
+   "section": "plugins",
+   "leaf": "audio-plugins",
+   "group": "instruments",
+   "family": "samplers",
+   "also_in": [],
+   "author": "Francesco Gauna Rizzo",
+   "status": "beta",
+   "version": "0.1.7-beta",
+   "systems": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "VST3",
+    "AU",
+    "CLAP",
+    "LV2"
+   ],
+   "licence": "Free while in beta · closed source",
+   "install_with": "ControlGraph",
+   "downloads": [
+    {
+     "system": "macos",
+     "file": "Sonda-0.1.7-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sonda-0.1.7-beta-macOS.pkg",
+     "bytes": 101099729,
+     "sha256": "4f047c09f99ae67ef1160284321783e19641ffdf9d87d0874c0906ba370e3dae"
+    },
+    {
+     "system": "linux",
+     "file": "Sonda-0.1.7-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sonda-0.1.7-beta-linux-x86_64.tar.gz",
+     "bytes": 86917127,
+     "sha256": "d36c71a568670b73aaedaf554f79d798cb048225739dfacf87329367f9415fae"
+    },
+    {
+     "system": "windows",
+     "file": "Sonda-0.1.7-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Sonda-0.1.7-beta-windows-x86_64.msi",
+     "bytes": 88530432,
+     "sha256": "5d9c37a03ce249fbbe5537e138f26b6288fdf25d3a952b8e265c4f49a3b34ccc"
     }
    ]
   },
@@ -2174,7 +2174,7 @@
    "also_in": [],
    "author": "Francesco Gauna Rizzo",
    "status": "beta",
-   "version": "0.1.5-beta",
+   "version": "0.1.6-beta",
    "systems": [
     "macos",
     "linux",
@@ -2191,24 +2191,24 @@
    "downloads": [
     {
      "system": "macos",
-     "file": "Tersus-0.1.5-beta-macOS.pkg",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tersus-0.1.5-beta-macOS.pkg",
-     "bytes": 17957416,
-     "sha256": "424373ff9cf8ddc208369c8355a193184684a0278b3120af8ca1bd9882b5a637"
+     "file": "Tersus-0.1.6-beta-macOS.pkg",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tersus-0.1.6-beta-macOS.pkg",
+     "bytes": 17988056,
+     "sha256": "076c80c6d58af4714c4d0591c92f943681298681a65f992ab7cf3bcbe3e9c928"
     },
     {
      "system": "linux",
-     "file": "Tersus-0.1.5-beta-linux-x86_64.tar.gz",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tersus-0.1.5-beta-linux-x86_64.tar.gz",
-     "bytes": 7899138,
-     "sha256": "fba64c57c04a496dc09a6333f60fa586d22e0e7919d25be9233b80c169289536"
+     "file": "Tersus-0.1.6-beta-linux-x86_64.tar.gz",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tersus-0.1.6-beta-linux-x86_64.tar.gz",
+     "bytes": 7914281,
+     "sha256": "ea3f2bd9f058a08b2dfa0350c954b455828a96916a9b453b9572ced244077da0"
     },
     {
      "system": "windows",
-     "file": "Tersus-0.1.5-beta-windows-x86_64.msi",
-     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tersus-0.1.5-beta-windows-x86_64.msi",
-     "bytes": 8270848,
-     "sha256": "b61b2d8667445c4bd7a1b8fdd3af5f65c54d002be7818d431f99e1320cb708c5"
+     "file": "Tersus-0.1.6-beta-windows-x86_64.msi",
+     "url": "https://github.com/Graph-Software/downloads/releases/download/plugins/Tersus-0.1.6-beta-windows-x86_64.msi",
+     "bytes": 8284672,
+     "sha256": "a8b5e19b0806ca5ce8f64b014be84f5ad0aa3c4cd675edcbaec62daec885b32c"
     }
    ]
   },
